@@ -1,0 +1,45 @@
+{
+ "fixture": "inline-ofx-duplicate-fitid.txt",
+ "passwords": [],
+ "format": "ofx",
+ "method": "ofx",
+ "status": "ok",
+ "bank": "Itaú",
+ "account": "56789-0",
+ "period_start": "2026-09-01",
+ "period_end": "2026-09-30",
+ "n_transactions": 2,
+ "warnings": [
+  "Identificadores repetidos no OFX; duplicidades conferidas por data, valor e descrição."
+ ],
+ "transactions": [
+  {
+   "date": "2026-09-15",
+   "amount": "35.00",
+   "description": "PIX RECEBIDO - JOÃO S",
+   "fitid": null,
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": "CREDIT",
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-20",
+   "amount": "-75.90",
+   "description": "PAGAMENTO DAS - SIMPLES NACIONAL",
+   "fitid": null,
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": "DEBIT",
+   "upload_id": null
+  }
+ ],
+ "balances": [
+  [
+   "2026-09-30",
+   "1234.56"
+  ]
+ ]
+}

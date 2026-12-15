@@ -1,0 +1,17 @@
+{
+ "fixture": "inline-json-not-openfinance.json",
+ "passwords": [],
+ "format": "openfinance",
+ "method": "none",
+ "status": "unreadable",
+ "bank": null,
+ "account": null,
+ "period_start": null,
+ "period_end": null,
+ "n_transactions": 0,
+ "warnings": [
+  "Arquivo JSON não está no formato de transações do Open Finance."
+ ],
+ "transactions": [],
+ "balances": []
+}

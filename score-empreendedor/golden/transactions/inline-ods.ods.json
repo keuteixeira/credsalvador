@@ -1,0 +1,54 @@
+{
+ "fixture": "inline-ods.ods",
+ "passwords": [],
+ "format": "ods",
+ "method": "tabular",
+ "status": "ok",
+ "bank": null,
+ "account": null,
+ "period_start": "2026-10-01",
+ "period_end": "2026-10-03",
+ "n_transactions": 3,
+ "warnings": [],
+ "transactions": [
+  {
+   "date": "2026-10-01",
+   "amount": "35.50",
+   "description": "PIX RECEBIDO - ANA B",
+   "fitid": null,
+   "balance": "1035.50",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-10-02",
+   "amount": "-210.00",
+   "description": "ATACADAO",
+   "fitid": null,
+   "balance": "825.50",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-10-03",
+   "amount": "300.25",
+   "description": "REPASSE MAQUININHA",
+   "fitid": null,
+   "balance": "1125.75",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  }
+ ],
+ "balances": [
+  [
+   "2026-10-03",
+   "1125.75"
+  ]
+ ]
+}

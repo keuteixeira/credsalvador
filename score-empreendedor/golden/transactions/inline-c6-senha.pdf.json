@@ -1,0 +1,138 @@
+{
+ "fixture": "inline-c6-senha.pdf",
+ "passwords": [
+  "123.456.789-09"
+ ],
+ "format": "pdf",
+ "method": "pdf-table",
+ "status": "ok",
+ "bank": null,
+ "account": null,
+ "period_start": "2026-09-01",
+ "period_end": "2026-09-02",
+ "n_transactions": 10,
+ "warnings": [],
+ "transactions": [
+  {
+   "date": "2026-09-01",
+   "amount": "18.20",
+   "description": "PIX RECEBIDO - Ana R",
+   "fitid": null,
+   "balance": "1842.04",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-01",
+   "amount": "39.43",
+   "description": "PIX RECEBIDO - Carla V",
+   "fitid": null,
+   "balance": "1881.47",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-01",
+   "amount": "32.38",
+   "description": "PIX RECEBIDO - Sueli S",
+   "fitid": null,
+   "balance": "1913.85",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-01",
+   "amount": "41.42",
+   "description": "PIX RECEBIDO - Quitéria P",
+   "fitid": null,
+   "balance": "1955.27",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-01",
+   "amount": "35.41",
+   "description": "PIX RECEBIDO - Jonas F",
+   "fitid": null,
+   "balance": "1990.68",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-01",
+   "amount": "40.77",
+   "description": "PIX RECEBIDO - Hugo T",
+   "fitid": null,
+   "balance": "2031.45",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-01",
+   "amount": "21.76",
+   "description": "PIX RECEBIDO - Elisa C",
+   "fitid": null,
+   "balance": "2053.21",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-01",
+   "amount": "-439.99",
+   "description": "COMPRA CARTAO - ATACADAO",
+   "fitid": null,
+   "balance": "1613.22",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-01",
+   "amount": "-29.90",
+   "description": "TARIFA PACOTE SERVICOS",
+   "fitid": null,
+   "balance": "1583.32",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-02",
+   "amount": "28.10",
+   "description": "PIX RECEBIDO - Fábio D",
+   "fitid": null,
+   "balance": "1611.42",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  }
+ ],
+ "balances": [
+  [
+   "2026-09-01",
+   "1823.84"
+  ],
+  [
+   "2026-09-02",
+   "1611.42"
+  ]
+ ],
+ "without_password": "needs_password"
+}

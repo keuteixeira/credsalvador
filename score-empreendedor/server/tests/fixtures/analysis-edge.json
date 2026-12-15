@@ -1,0 +1,7056 @@
+{
+ "stats_flows": {
+  "empty": {
+   "txs": [],
+   "today": "2026-12-02",
+   "stated": [],
+   "loan": null,
+   "stats": {
+    "disponivel": false
+   },
+   "flows": {
+    "disponivel": false
+   }
+  },
+  "single_transaction": {
+   "txs": [
+    {
+     "date": "2026-11-10",
+     "amount": "100.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [],
+   "loan": 3000,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-11"
+    ],
+    "meses_rotulos": [
+     "novembro de 2026"
+    ],
+    "inicio": "2026-11-01",
+    "fim": "2026-11-30",
+    "n_lancamentos": 1,
+    "por_mes": [
+     {
+      "mes": "2026-11",
+      "rotulo": "novembro de 2026",
+      "entradas": 100.0,
+      "saidas": -0.0,
+      "vendas": 100.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     }
+    ],
+    "vendas_media_mensal": 100.0,
+    "saidas_negocio_media_mensal": 0.0,
+    "sobra_media_mensal": 100.0,
+    "saldo_medio": null,
+    "saldo_medio_fonte": null,
+    "razao_saldo_vendas_pct": null,
+    "cv_semanal_vendas": 1.73,
+    "semanas_sem_venda": 3,
+    "n_semanas": 4,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": null,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "novembro de 2026",
+    "mes_mais_fraco": "novembro de 2026",
+    "meses_pagamento_saudavel": 100,
+    "por_categoria": {
+     "venda": {
+      "qtd": 1,
+      "valor": 100.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-11",
+      "rotulo": "nov/26",
+      "entradas": 100.0,
+      "saidas": 0.0,
+      "liquido": 100.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-11-02",
+      "rotulo": "02/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-09",
+      "rotulo": "09/11",
+      "entradas": 100.0,
+      "saidas": 0.0,
+      "liquido": 100.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-16",
+      "rotulo": "16/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-23",
+      "rotulo": "23/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-30",
+      "rotulo": "30/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 100.0,
+     "saidas": 0.0,
+     "entradas_media_mensal": 100.0,
+     "saidas_media_mensal": 0.0,
+     "n_lancamentos": 1
+    },
+    "crescimento": null
+   }
+  },
+  "only_the_current_month": {
+   "txs": [
+    {
+     "date": "2026-12-01",
+     "amount": "100.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [],
+   "loan": null,
+   "stats": {
+    "disponivel": false
+   },
+   "flows": {
+    "disponivel": false
+   }
+  },
+  "gap_of_whole_months": {
+   "txs": [
+    {
+     "date": "2026-06-01",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "110.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-02",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "120.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-03",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "130.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-04",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "140.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-05",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "150.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-06",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "160.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-07",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "170.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-08",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "180.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-09",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "190.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-10",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "200.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-11",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "210.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-12",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "220.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-13",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "230.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-14",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "240.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-15",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "250.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-16",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "260.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-17",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "270.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-18",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "280.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-19",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "290.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-20",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "300.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-21",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "310.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-22",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "320.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-23",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "330.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-24",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "340.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-25",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "350.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-26",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "360.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-27",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "370.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-28",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "380.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-29",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "390.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-06-30",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "400.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-01",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "420.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-02",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "440.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-03",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "460.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-04",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "480.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-05",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "500.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-06",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "520.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-07",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "540.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-08",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "560.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-09",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "580.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-10",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "600.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-11",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "620.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-12",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "640.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-13",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "660.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-14",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "680.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-15",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "700.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-16",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "720.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-17",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "740.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-18",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "760.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-19",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "780.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-20",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "800.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-21",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "820.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-22",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "840.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-23",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "860.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-24",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "880.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-25",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "900.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-26",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "920.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-27",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "940.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-28",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "960.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-29",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "980.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-30",
+     "amount": "20.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": "1000.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [],
+   "loan": 2000,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-06",
+     "2026-09"
+    ],
+    "meses_rotulos": [
+     "junho de 2026",
+     "setembro de 2026"
+    ],
+    "inicio": "2026-06-01",
+    "fim": "2026-09-30",
+    "n_lancamentos": 60,
+    "por_mes": [
+     {
+      "mes": "2026-06",
+      "rotulo": "junho de 2026",
+      "entradas": 300.0,
+      "saidas": -0.0,
+      "vendas": 300.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": 255.0
+     },
+     {
+      "mes": "2026-09",
+      "rotulo": "setembro de 2026",
+      "entradas": 600.0,
+      "saidas": -0.0,
+      "vendas": 600.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": 710.0
+     }
+    ],
+    "vendas_media_mensal": 450.0,
+    "saidas_negocio_media_mensal": 0.0,
+    "sobra_media_mensal": 450.0,
+    "saldo_medio": 482.5,
+    "saldo_medio_fonte": "extrato",
+    "razao_saldo_vendas_pct": 107.2,
+    "cv_semanal_vendas": 0.35,
+    "semanas_sem_venda": 0,
+    "n_semanas": 7,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": null,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "setembro de 2026",
+    "mes_mais_fraco": "junho de 2026",
+    "meses_pagamento_saudavel": 15,
+    "por_categoria": {
+     "venda": {
+      "qtd": 60,
+      "valor": 900.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-06",
+      "rotulo": "jun/26",
+      "entradas": 300.0,
+      "saidas": 0.0,
+      "liquido": 300.0
+     },
+     {
+      "periodo": "2026-09",
+      "rotulo": "set/26",
+      "entradas": 600.0,
+      "saidas": 0.0,
+      "liquido": 600.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-06-01",
+      "rotulo": "01/06",
+      "entradas": 70.0,
+      "saidas": 0.0,
+      "liquido": 70.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-06-08",
+      "rotulo": "08/06",
+      "entradas": 70.0,
+      "saidas": 0.0,
+      "liquido": 70.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-06-15",
+      "rotulo": "15/06",
+      "entradas": 70.0,
+      "saidas": 0.0,
+      "liquido": 70.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-06-22",
+      "rotulo": "22/06",
+      "entradas": 70.0,
+      "saidas": 0.0,
+      "liquido": 70.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-06-29",
+      "rotulo": "29/06",
+      "entradas": 20.0,
+      "saidas": 0.0,
+      "liquido": 20.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-08-31",
+      "rotulo": "31/08",
+      "entradas": 120.0,
+      "saidas": 0.0,
+      "liquido": 120.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-09-07",
+      "rotulo": "07/09",
+      "entradas": 140.0,
+      "saidas": 0.0,
+      "liquido": 140.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-09-14",
+      "rotulo": "14/09",
+      "entradas": 140.0,
+      "saidas": 0.0,
+      "liquido": 140.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-09-21",
+      "rotulo": "21/09",
+      "entradas": 140.0,
+      "saidas": 0.0,
+      "liquido": 140.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 60.0,
+      "saidas": 0.0,
+      "liquido": 60.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 900.0,
+     "saidas": 0.0,
+     "entradas_media_mensal": 450.0,
+     "saidas_media_mensal": 0.0,
+     "n_lancamentos": 60
+    },
+    "crescimento": {
+     "de": "junho",
+     "ate": "setembro",
+     "pct": 100.0
+    }
+   }
+  },
+  "year_boundary_and_last_six_months": {
+   "txs": [
+    {
+     "date": "2025-09-03",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-04",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-05",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-06",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-07",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-08",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-09",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-10",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-11",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-12",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-13",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-14",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-15",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-16",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-17",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-18",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-19",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-09-20",
+     "amount": "5.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-01",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-02",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-03",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-04",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-05",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-06",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-07",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-08",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-09",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-10",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-11",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-12",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-13",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-14",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-15",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-16",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-17",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-18",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-19",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-20",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-21",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-22",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-23",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-24",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-25",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-26",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-27",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-28",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-29",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-30",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-10-31",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-01",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-02",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-03",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-04",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-05",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-06",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-07",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-08",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-09",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-10",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-11",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-12",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-13",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-14",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-15",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-16",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-17",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-18",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-19",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-20",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-21",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-22",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-23",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-24",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-25",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-26",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-27",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-28",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-29",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-11-30",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-01",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-02",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-03",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-04",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-05",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-06",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-07",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-08",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-09",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-10",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-11",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-12",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-13",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-14",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-15",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-16",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-17",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-18",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-19",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-20",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-21",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-22",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-23",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-24",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-25",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-26",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-27",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-28",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-29",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-30",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-31",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-01",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-02",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-03",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-04",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-05",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-06",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-07",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-08",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-09",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-10",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-11",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-12",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-13",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-14",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-15",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-16",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-17",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-18",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-19",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-20",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-21",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-22",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-23",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-24",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-25",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-26",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-27",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-28",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-29",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-30",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-01-31",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-01",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-02",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-03",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-04",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-05",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-06",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-07",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-08",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-09",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-10",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-11",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-12",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-13",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-14",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-15",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-16",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-17",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-18",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-19",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-20",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-21",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-22",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-23",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-24",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-25",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-26",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-27",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-02-28",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-01",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-02",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-03",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-04",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-05",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-06",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-07",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-08",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-09",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-10",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-11",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-12",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-13",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-14",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-15",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-16",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-17",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-18",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-19",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-20",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-21",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-22",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-23",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-24",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-25",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-26",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-27",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-28",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-29",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-30",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-03-31",
+     "amount": "7.50",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2025-12-31",
+     "amount": "-50.00",
+     "description": "COMPRA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "despesa_negocio"
+    },
+    {
+     "date": "2026-01-01",
+     "amount": "-30.00",
+     "description": "SALAO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "despesa_pessoal"
+    }
+   ],
+   "today": "2026-04-15",
+   "stated": [],
+   "loan": 1000,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2025-10",
+     "2025-11",
+     "2025-12",
+     "2026-01",
+     "2026-02",
+     "2026-03"
+    ],
+    "meses_rotulos": [
+     "outubro de 2025",
+     "novembro de 2025",
+     "dezembro de 2025",
+     "janeiro de 2026",
+     "fevereiro de 2026",
+     "março de 2026"
+    ],
+    "inicio": "2025-10-01",
+    "fim": "2026-03-31",
+    "n_lancamentos": 184,
+    "por_mes": [
+     {
+      "mes": "2025-10",
+      "rotulo": "outubro de 2025",
+      "entradas": 232.5,
+      "saidas": -0.0,
+      "vendas": 232.5,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     },
+     {
+      "mes": "2025-11",
+      "rotulo": "novembro de 2025",
+      "entradas": 225.0,
+      "saidas": -0.0,
+      "vendas": 225.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     },
+     {
+      "mes": "2025-12",
+      "rotulo": "dezembro de 2025",
+      "entradas": 232.5,
+      "saidas": 50.0,
+      "vendas": 232.5,
+      "retiradas": -0.0,
+      "saidas_negocio": 50.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     },
+     {
+      "mes": "2026-01",
+      "rotulo": "janeiro de 2026",
+      "entradas": 232.5,
+      "saidas": 30.0,
+      "vendas": 232.5,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 1,
+      "despesas_pessoais_valor": 30.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     },
+     {
+      "mes": "2026-02",
+      "rotulo": "fevereiro de 2026",
+      "entradas": 210.0,
+      "saidas": -0.0,
+      "vendas": 210.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     },
+     {
+      "mes": "2026-03",
+      "rotulo": "março de 2026",
+      "entradas": 232.5,
+      "saidas": -0.0,
+      "vendas": 232.5,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     }
+    ],
+    "vendas_media_mensal": 227.5,
+    "saidas_negocio_media_mensal": 8.33,
+    "sobra_media_mensal": 219.17,
+    "saldo_medio": null,
+    "saldo_medio_fonte": null,
+    "razao_saldo_vendas_pct": null,
+    "cv_semanal_vendas": 0.0,
+    "semanas_sem_venda": 0,
+    "n_semanas": 25,
+    "despesas_pessoais_por_mes": 0.2,
+    "despesas_pessoais_max_mes": 1,
+    "despesas_pessoais_total": 30.0,
+    "despesas_pessoais_pct_saidas": 37.5,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "outubro de 2025",
+    "mes_mais_fraco": "fevereiro de 2026",
+    "meses_pagamento_saudavel": 16,
+    "por_categoria": {
+     "venda": {
+      "qtd": 182,
+      "valor": 1365.0
+     },
+     "despesa_negocio": {
+      "qtd": 1,
+      "valor": -50.0
+     },
+     "despesa_pessoal": {
+      "qtd": 1,
+      "valor": -30.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2025-10",
+      "rotulo": "out/25",
+      "entradas": 232.5,
+      "saidas": 0.0,
+      "liquido": 232.5
+     },
+     {
+      "periodo": "2025-11",
+      "rotulo": "nov/25",
+      "entradas": 225.0,
+      "saidas": 0.0,
+      "liquido": 225.0
+     },
+     {
+      "periodo": "2025-12",
+      "rotulo": "dez/25",
+      "entradas": 232.5,
+      "saidas": 50.0,
+      "liquido": 182.5
+     },
+     {
+      "periodo": "2026-01",
+      "rotulo": "jan/26",
+      "entradas": 232.5,
+      "saidas": 30.0,
+      "liquido": 202.5
+     },
+     {
+      "periodo": "2026-02",
+      "rotulo": "fev/26",
+      "entradas": 210.0,
+      "saidas": 0.0,
+      "liquido": 210.0
+     },
+     {
+      "periodo": "2026-03",
+      "rotulo": "mar/26",
+      "entradas": 232.5,
+      "saidas": 0.0,
+      "liquido": 232.5
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2025-09-29",
+      "rotulo": "29/09",
+      "entradas": 37.5,
+      "saidas": 0.0,
+      "liquido": 37.5,
+      "parcial": true
+     },
+     {
+      "periodo": "2025-10-06",
+      "rotulo": "06/10",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-10-13",
+      "rotulo": "13/10",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-10-20",
+      "rotulo": "20/10",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-10-27",
+      "rotulo": "27/10",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-11-03",
+      "rotulo": "03/11",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-11-10",
+      "rotulo": "10/11",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-11-17",
+      "rotulo": "17/11",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-11-24",
+      "rotulo": "24/11",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-12-01",
+      "rotulo": "01/12",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-12-08",
+      "rotulo": "08/12",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-12-15",
+      "rotulo": "15/12",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-12-22",
+      "rotulo": "22/12",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2025-12-29",
+      "rotulo": "29/12",
+      "entradas": 52.5,
+      "saidas": 80.0,
+      "liquido": -27.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-01-05",
+      "rotulo": "05/01",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-01-12",
+      "rotulo": "12/01",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-01-19",
+      "rotulo": "19/01",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-01-26",
+      "rotulo": "26/01",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-02-02",
+      "rotulo": "02/02",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-02-09",
+      "rotulo": "09/02",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-02-16",
+      "rotulo": "16/02",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-02-23",
+      "rotulo": "23/02",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-03-02",
+      "rotulo": "02/03",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-03-09",
+      "rotulo": "09/03",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-03-16",
+      "rotulo": "16/03",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-03-23",
+      "rotulo": "23/03",
+      "entradas": 52.5,
+      "saidas": 0.0,
+      "liquido": 52.5,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-03-30",
+      "rotulo": "30/03",
+      "entradas": 15.0,
+      "saidas": 0.0,
+      "liquido": 15.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 1365.0,
+     "saidas": 80.0,
+     "entradas_media_mensal": 227.5,
+     "saidas_media_mensal": 13.33,
+     "n_lancamentos": 184
+    },
+    "crescimento": {
+     "de": "outubro",
+     "ate": "março",
+     "pct": 0.0
+    }
+   }
+  },
+  "weeks_split_across_months": {
+   "txs": [
+    {
+     "date": "2026-09-29",
+     "amount": "100.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-09-30",
+     "amount": "50.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "70.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-04",
+     "amount": "-20.00",
+     "description": "COMPRA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "despesa_negocio"
+    },
+    {
+     "date": "2026-10-05",
+     "amount": "10.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-31",
+     "amount": "5.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-11-01",
+     "amount": "8.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    }
+   ],
+   "today": "2026-11-20",
+   "stated": [],
+   "loan": null,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-09",
+     "2026-10"
+    ],
+    "meses_rotulos": [
+     "setembro de 2026",
+     "outubro de 2026"
+    ],
+    "inicio": "2026-09-01",
+    "fim": "2026-10-31",
+    "n_lancamentos": 6,
+    "por_mes": [
+     {
+      "mes": "2026-09",
+      "rotulo": "setembro de 2026",
+      "entradas": 150.0,
+      "saidas": -0.0,
+      "vendas": 150.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     },
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 85.0,
+      "saidas": 20.0,
+      "vendas": 85.0,
+      "retiradas": -0.0,
+      "saidas_negocio": 20.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     }
+    ],
+    "vendas_media_mensal": 117.5,
+    "saidas_negocio_media_mensal": 10.0,
+    "sobra_media_mensal": 107.5,
+    "saldo_medio": null,
+    "saldo_medio_fonte": null,
+    "razao_saldo_vendas_pct": null,
+    "cv_semanal_vendas": 2.33,
+    "semanas_sem_venda": 5,
+    "n_semanas": 7,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": 0.0,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "setembro de 2026",
+    "mes_mais_fraco": "outubro de 2026",
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 5,
+      "valor": 235.0
+     },
+     "despesa_negocio": {
+      "qtd": 1,
+      "valor": -20.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-09",
+      "rotulo": "set/26",
+      "entradas": 150.0,
+      "saidas": 0.0,
+      "liquido": 150.0
+     },
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 85.0,
+      "saidas": 20.0,
+      "liquido": 65.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-08-31",
+      "rotulo": "31/08",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-09-07",
+      "rotulo": "07/09",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-09-14",
+      "rotulo": "14/09",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-09-21",
+      "rotulo": "21/09",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 220.0,
+      "saidas": 20.0,
+      "liquido": 200.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 10.0,
+      "saidas": 0.0,
+      "liquido": 10.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 5.0,
+      "saidas": 0.0,
+      "liquido": 5.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 235.0,
+     "saidas": 20.0,
+     "entradas_media_mensal": 117.5,
+     "saidas_media_mensal": 10.0,
+     "n_lancamentos": 6
+    },
+    "crescimento": {
+     "de": "setembro",
+     "ate": "outubro",
+     "pct": -43.3
+    }
+   }
+  },
+  "negative_and_zero_totals": {
+   "txs": [
+    {
+     "date": "2026-10-02",
+     "amount": "-100.00",
+     "description": "REFUND",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-03",
+     "amount": "0.00",
+     "description": "ZERO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-11-04",
+     "amount": "-5.00",
+     "description": "X",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "despesa_negocio"
+    },
+    {
+     "date": "2026-11-05",
+     "amount": "0.00",
+     "description": "ZERO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "outro"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [],
+   "loan": 500,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-10",
+     "2026-11"
+    ],
+    "meses_rotulos": [
+     "outubro de 2026",
+     "novembro de 2026"
+    ],
+    "inicio": "2026-10-01",
+    "fim": "2026-11-30",
+    "n_lancamentos": 4,
+    "por_mes": [
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 0.0,
+      "saidas": 100.0,
+      "vendas": -100.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     },
+     {
+      "mes": "2026-11",
+      "rotulo": "novembro de 2026",
+      "entradas": 0.0,
+      "saidas": 5.0,
+      "vendas": 0.0,
+      "retiradas": -0.0,
+      "saidas_negocio": 5.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     }
+    ],
+    "vendas_media_mensal": -50.0,
+    "saidas_negocio_media_mensal": 2.5,
+    "sobra_media_mensal": -52.5,
+    "saldo_medio": null,
+    "saldo_medio_fonte": null,
+    "razao_saldo_vendas_pct": null,
+    "cv_semanal_vendas": null,
+    "semanas_sem_venda": 8,
+    "n_semanas": 8,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": 0.0,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": null,
+    "mes_mais_fraco": null,
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 2,
+      "valor": -100.0
+     },
+     "despesa_negocio": {
+      "qtd": 1,
+      "valor": -5.0
+     },
+     "outro": {
+      "qtd": 1,
+      "valor": 0.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 0.0,
+      "saidas": 100.0,
+      "liquido": -100.0
+     },
+     {
+      "periodo": "2026-11",
+      "rotulo": "nov/26",
+      "entradas": 0.0,
+      "saidas": 5.0,
+      "liquido": -5.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 0.0,
+      "saidas": 100.0,
+      "liquido": -100.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-02",
+      "rotulo": "02/11",
+      "entradas": 0.0,
+      "saidas": 5.0,
+      "liquido": -5.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-09",
+      "rotulo": "09/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-16",
+      "rotulo": "16/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-23",
+      "rotulo": "23/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-30",
+      "rotulo": "30/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 0.0,
+     "saidas": 105.0,
+     "entradas_media_mensal": 0.0,
+     "saidas_media_mensal": 52.5,
+     "n_lancamentos": 4
+    },
+    "crescimento": null
+   }
+  },
+  "all_zero_sales": {
+   "txs": [
+    {
+     "date": "2026-10-02",
+     "amount": "0.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-11-04",
+     "amount": "-5.00",
+     "description": "X",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "despesa_pessoal"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [],
+   "loan": null,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-10",
+     "2026-11"
+    ],
+    "meses_rotulos": [
+     "outubro de 2026",
+     "novembro de 2026"
+    ],
+    "inicio": "2026-10-01",
+    "fim": "2026-11-30",
+    "n_lancamentos": 2,
+    "por_mes": [
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 0.0,
+      "saidas": -0.0,
+      "vendas": 0.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     },
+     {
+      "mes": "2026-11",
+      "rotulo": "novembro de 2026",
+      "entradas": 0.0,
+      "saidas": 5.0,
+      "vendas": 0.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 1,
+      "despesas_pessoais_valor": 5.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     }
+    ],
+    "vendas_media_mensal": 0.0,
+    "saidas_negocio_media_mensal": 0.0,
+    "sobra_media_mensal": 0.0,
+    "saldo_medio": null,
+    "saldo_medio_fonte": null,
+    "razao_saldo_vendas_pct": null,
+    "cv_semanal_vendas": null,
+    "semanas_sem_venda": 8,
+    "n_semanas": 8,
+    "despesas_pessoais_por_mes": 0.5,
+    "despesas_pessoais_max_mes": 1,
+    "despesas_pessoais_total": 5.0,
+    "despesas_pessoais_pct_saidas": 100.0,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": null,
+    "mes_mais_fraco": null,
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 1,
+      "valor": 0.0
+     },
+     "despesa_pessoal": {
+      "qtd": 1,
+      "valor": -5.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 0.0,
+      "saidas": -0.0,
+      "liquido": 0.0
+     },
+     {
+      "periodo": "2026-11",
+      "rotulo": "nov/26",
+      "entradas": 0.0,
+      "saidas": 5.0,
+      "liquido": -5.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 0.0,
+      "saidas": -0.0,
+      "liquido": 0.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-02",
+      "rotulo": "02/11",
+      "entradas": 0.0,
+      "saidas": 5.0,
+      "liquido": -5.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-09",
+      "rotulo": "09/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-16",
+      "rotulo": "16/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-23",
+      "rotulo": "23/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-30",
+      "rotulo": "30/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 0.0,
+     "saidas": 5.0,
+     "entradas_media_mensal": 0.0,
+     "saidas_media_mensal": 2.5,
+     "n_lancamentos": 2
+    },
+    "crescimento": null
+   }
+  },
+  "half_even_rounding_of_a_tie": {
+   "txs": [
+    {
+     "date": "2026-10-05",
+     "amount": "100.25",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-11-05",
+     "amount": "100.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [],
+   "loan": null,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-10",
+     "2026-11"
+    ],
+    "meses_rotulos": [
+     "outubro de 2026",
+     "novembro de 2026"
+    ],
+    "inicio": "2026-10-01",
+    "fim": "2026-11-30",
+    "n_lancamentos": 2,
+    "por_mes": [
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 100.25,
+      "saidas": -0.0,
+      "vendas": 100.25,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     },
+     {
+      "mes": "2026-11",
+      "rotulo": "novembro de 2026",
+      "entradas": 100.0,
+      "saidas": -0.0,
+      "vendas": 100.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     }
+    ],
+    "vendas_media_mensal": 100.12,
+    "saidas_negocio_media_mensal": 0.0,
+    "sobra_media_mensal": 100.12,
+    "saldo_medio": null,
+    "saldo_medio_fonte": null,
+    "razao_saldo_vendas_pct": null,
+    "cv_semanal_vendas": 1.73,
+    "semanas_sem_venda": 6,
+    "n_semanas": 8,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": null,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "outubro de 2026",
+    "mes_mais_fraco": "novembro de 2026",
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 2,
+      "valor": 200.25
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 100.25,
+      "saidas": 0.0,
+      "liquido": 100.25
+     },
+     {
+      "periodo": "2026-11",
+      "rotulo": "nov/26",
+      "entradas": 100.0,
+      "saidas": 0.0,
+      "liquido": 100.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 100.25,
+      "saidas": 0.0,
+      "liquido": 100.25,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-02",
+      "rotulo": "02/11",
+      "entradas": 100.0,
+      "saidas": 0.0,
+      "liquido": 100.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-09",
+      "rotulo": "09/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-16",
+      "rotulo": "16/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-23",
+      "rotulo": "23/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-11-30",
+      "rotulo": "30/11",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 200.25,
+     "saidas": 0.0,
+     "entradas_media_mensal": 100.12,
+     "saidas_media_mensal": 0.0,
+     "n_lancamentos": 2
+    },
+    "crescimento": {
+     "de": "outubro",
+     "ate": "novembro",
+     "pct": -0.2
+    }
+   }
+  },
+  "week_without_sales_and_cv": {
+   "txs": [
+    {
+     "date": "2026-10-05",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-06",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-07",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-08",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-09",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-10",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-11",
+     "amount": "10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-19",
+     "amount": "30.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-20",
+     "amount": "30.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-21",
+     "amount": "30.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-22",
+     "amount": "30.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-23",
+     "amount": "30.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-24",
+     "amount": "30.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-25",
+     "amount": "30.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-30",
+     "amount": "1.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "outro"
+    }
+   ],
+   "today": "2026-11-15",
+   "stated": [],
+   "loan": null,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-10"
+    ],
+    "meses_rotulos": [
+     "outubro de 2026"
+    ],
+    "inicio": "2026-10-01",
+    "fim": "2026-10-31",
+    "n_lancamentos": 15,
+    "por_mes": [
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 281.0,
+      "saidas": -0.0,
+      "vendas": 280.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     }
+    ],
+    "vendas_media_mensal": 280.0,
+    "saidas_negocio_media_mensal": 0.0,
+    "sobra_media_mensal": 280.0,
+    "saldo_medio": null,
+    "saldo_medio_fonte": null,
+    "razao_saldo_vendas_pct": null,
+    "cv_semanal_vendas": 0.94,
+    "semanas_sem_venda": 1,
+    "n_semanas": 3,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": null,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "outubro de 2026",
+    "mes_mais_fraco": "outubro de 2026",
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 14,
+      "valor": 280.0
+     },
+     "outro": {
+      "qtd": 1,
+      "valor": 1.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 281.0,
+      "saidas": 0.0,
+      "liquido": 281.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 70.0,
+      "saidas": 0.0,
+      "liquido": 70.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 210.0,
+      "saidas": 0.0,
+      "liquido": 210.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 1.0,
+      "saidas": 0.0,
+      "liquido": 1.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 281.0,
+     "saidas": 0.0,
+     "entradas_media_mensal": 281.0,
+     "saidas_media_mensal": 0.0,
+     "n_lancamentos": 15
+    },
+    "crescimento": null
+   }
+  },
+  "stated_balance_after_the_period_is_clamped": {
+   "txs": [
+    {
+     "date": "2026-10-03",
+     "amount": "100.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-20",
+     "amount": "-50.00",
+     "description": "X",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "despesa_negocio"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [
+    [
+     "2026-12-01",
+     "900.00"
+    ]
+   ],
+   "loan": null,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-10"
+    ],
+    "meses_rotulos": [
+     "outubro de 2026"
+    ],
+    "inicio": "2026-10-01",
+    "fim": "2026-10-31",
+    "n_lancamentos": 2,
+    "por_mes": [
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 100.0,
+      "saidas": 50.0,
+      "vendas": 100.0,
+      "retiradas": -0.0,
+      "saidas_negocio": 50.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": 924.19
+     }
+    ],
+    "vendas_media_mensal": 100.0,
+    "saidas_negocio_media_mensal": 50.0,
+    "sobra_media_mensal": 50.0,
+    "saldo_medio": 924.19,
+    "saldo_medio_fonte": "saldo informado",
+    "razao_saldo_vendas_pct": 924.2,
+    "cv_semanal_vendas": null,
+    "semanas_sem_venda": 3,
+    "n_semanas": 3,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": 0.0,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "outubro de 2026",
+    "mes_mais_fraco": "outubro de 2026",
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 1,
+      "valor": 100.0
+     },
+     "despesa_negocio": {
+      "qtd": 1,
+      "valor": -50.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 100.0,
+      "saidas": 50.0,
+      "liquido": 50.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 100.0,
+      "saidas": 0.0,
+      "liquido": 100.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 0.0,
+      "saidas": 50.0,
+      "liquido": -50.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 100.0,
+     "saidas": 50.0,
+     "entradas_media_mensal": 100.0,
+     "saidas_media_mensal": 50.0,
+     "n_lancamentos": 2
+    },
+    "crescimento": null
+   }
+  },
+  "stated_balance_before_the_period_is_ignored": {
+   "txs": [
+    {
+     "date": "2026-10-03",
+     "amount": "100.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [
+    [
+     "2026-09-30",
+     "900.00"
+    ]
+   ],
+   "loan": null,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-10"
+    ],
+    "meses_rotulos": [
+     "outubro de 2026"
+    ],
+    "inicio": "2026-10-01",
+    "fim": "2026-10-31",
+    "n_lancamentos": 1,
+    "por_mes": [
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 100.0,
+      "saidas": -0.0,
+      "vendas": 100.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     }
+    ],
+    "vendas_media_mensal": 100.0,
+    "saidas_negocio_media_mensal": 0.0,
+    "sobra_media_mensal": 100.0,
+    "saldo_medio": null,
+    "saldo_medio_fonte": null,
+    "razao_saldo_vendas_pct": null,
+    "cv_semanal_vendas": null,
+    "semanas_sem_venda": 3,
+    "n_semanas": 3,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": null,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "outubro de 2026",
+    "mes_mais_fraco": "outubro de 2026",
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 1,
+      "valor": 100.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 100.0,
+      "saidas": 0.0,
+      "liquido": 100.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 100.0,
+      "saidas": 0.0,
+      "liquido": 100.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 100.0,
+     "saidas": 0.0,
+     "entradas_media_mensal": 100.0,
+     "saidas_media_mensal": 0.0,
+     "n_lancamentos": 1
+    },
+    "crescimento": null
+   }
+  },
+  "latest_stated_balance_wins": {
+   "txs": [
+    {
+     "date": "2026-10-03",
+     "amount": "100.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [
+    [
+     "2026-10-10",
+     "1.00"
+    ],
+    [
+     "2026-10-31",
+     "300.00"
+    ],
+    [
+     "2026-10-15",
+     "5.00"
+    ]
+   ],
+   "loan": null,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-10"
+    ],
+    "meses_rotulos": [
+     "outubro de 2026"
+    ],
+    "inicio": "2026-10-01",
+    "fim": "2026-10-31",
+    "n_lancamentos": 1,
+    "por_mes": [
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 100.0,
+      "saidas": -0.0,
+      "vendas": 100.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": 293.55
+     }
+    ],
+    "vendas_media_mensal": 100.0,
+    "saidas_negocio_media_mensal": 0.0,
+    "sobra_media_mensal": 100.0,
+    "saldo_medio": 293.55,
+    "saldo_medio_fonte": "saldo informado",
+    "razao_saldo_vendas_pct": 293.5,
+    "cv_semanal_vendas": null,
+    "semanas_sem_venda": 3,
+    "n_semanas": 3,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": null,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "outubro de 2026",
+    "mes_mais_fraco": "outubro de 2026",
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 1,
+      "valor": 100.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 100.0,
+      "saidas": 0.0,
+      "liquido": 100.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 100.0,
+      "saidas": 0.0,
+      "liquido": 100.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 100.0,
+     "saidas": 0.0,
+     "entradas_media_mensal": 100.0,
+     "saidas_media_mensal": 0.0,
+     "n_lancamentos": 1
+    },
+    "crescimento": null
+   }
+  },
+  "last_balance_in_file_order_within_a_day": {
+   "txs": [
+    {
+     "date": "2026-10-03",
+     "amount": "100.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": "500.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-03",
+     "amount": "-10.00",
+     "description": "X",
+     "fitid": null,
+     "balance": "490.00",
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "despesa_negocio"
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [
+    [
+     "2026-10-31",
+     "1.00"
+    ]
+   ],
+   "loan": null,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-10"
+    ],
+    "meses_rotulos": [
+     "outubro de 2026"
+    ],
+    "inicio": "2026-10-01",
+    "fim": "2026-10-31",
+    "n_lancamentos": 2,
+    "por_mes": [
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 100.0,
+      "saidas": 10.0,
+      "vendas": 100.0,
+      "retiradas": -0.0,
+      "saidas_negocio": 10.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": 484.19
+     }
+    ],
+    "vendas_media_mensal": 100.0,
+    "saidas_negocio_media_mensal": 10.0,
+    "sobra_media_mensal": 90.0,
+    "saldo_medio": 484.19,
+    "saldo_medio_fonte": "extrato",
+    "razao_saldo_vendas_pct": 484.2,
+    "cv_semanal_vendas": null,
+    "semanas_sem_venda": 3,
+    "n_semanas": 3,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": 0.0,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "outubro de 2026",
+    "mes_mais_fraco": "outubro de 2026",
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 1,
+      "valor": 100.0
+     },
+     "despesa_negocio": {
+      "qtd": 1,
+      "valor": -10.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 100.0,
+      "saidas": 10.0,
+      "liquido": 90.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 100.0,
+      "saidas": 10.0,
+      "liquido": 90.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 100.0,
+     "saidas": 10.0,
+     "entradas_media_mensal": 100.0,
+     "saidas_media_mensal": 10.0,
+     "n_lancamentos": 2
+    },
+    "crescimento": null
+   }
+  },
+  "unknown_and_missing_categories": {
+   "txs": [
+    {
+     "date": "2026-10-03",
+     "amount": "100.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "venda"
+    },
+    {
+     "date": "2026-10-04",
+     "amount": "5.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "categoria": "inventada"
+    },
+    {
+     "date": "2026-10-05",
+     "amount": "7.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null
+    }
+   ],
+   "today": "2026-12-02",
+   "stated": [],
+   "loan": null,
+   "stats": {
+    "disponivel": true,
+    "meses": [
+     "2026-10"
+    ],
+    "meses_rotulos": [
+     "outubro de 2026"
+    ],
+    "inicio": "2026-10-01",
+    "fim": "2026-10-31",
+    "n_lancamentos": 3,
+    "por_mes": [
+     {
+      "mes": "2026-10",
+      "rotulo": "outubro de 2026",
+      "entradas": 112.0,
+      "saidas": -0.0,
+      "vendas": 100.0,
+      "retiradas": -0.0,
+      "saidas_negocio": -0.0,
+      "despesas_pessoais_qtd": 0,
+      "despesas_pessoais_valor": -0.0,
+      "impostos_qtd": 0,
+      "parcelas_emprestimo": -0.0,
+      "saldo_medio": null
+     }
+    ],
+    "vendas_media_mensal": 100.0,
+    "saidas_negocio_media_mensal": 0.0,
+    "sobra_media_mensal": 100.0,
+    "saldo_medio": null,
+    "saldo_medio_fonte": null,
+    "razao_saldo_vendas_pct": null,
+    "cv_semanal_vendas": null,
+    "semanas_sem_venda": 3,
+    "n_semanas": 3,
+    "despesas_pessoais_por_mes": 0.0,
+    "despesas_pessoais_max_mes": 0,
+    "despesas_pessoais_total": 0.0,
+    "despesas_pessoais_pct_saidas": null,
+    "retiradas_total": 0.0,
+    "meses_com_retirada": 0,
+    "meses_com_das": 0,
+    "parcelas_emprestimo_total": 0.0,
+    "mes_mais_forte": "outubro de 2026",
+    "mes_mais_fraco": "outubro de 2026",
+    "meses_pagamento_saudavel": null,
+    "por_categoria": {
+     "venda": {
+      "qtd": 1,
+      "valor": 100.0
+     }
+    }
+   },
+   "flows": {
+    "disponivel": true,
+    "meses": [
+     {
+      "periodo": "2026-10",
+      "rotulo": "out/26",
+      "entradas": 112.0,
+      "saidas": 0.0,
+      "liquido": 112.0
+     }
+    ],
+    "semanas": [
+     {
+      "periodo": "2026-09-28",
+      "rotulo": "28/09",
+      "entradas": 105.0,
+      "saidas": 0.0,
+      "liquido": 105.0,
+      "parcial": true
+     },
+     {
+      "periodo": "2026-10-05",
+      "rotulo": "05/10",
+      "entradas": 7.0,
+      "saidas": 0.0,
+      "liquido": 7.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-12",
+      "rotulo": "12/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-19",
+      "rotulo": "19/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": false
+     },
+     {
+      "periodo": "2026-10-26",
+      "rotulo": "26/10",
+      "entradas": 0.0,
+      "saidas": 0.0,
+      "liquido": 0.0,
+      "parcial": true
+     }
+    ],
+    "totais": {
+     "entradas": 112.0,
+     "saidas": 0.0,
+     "entradas_media_mensal": 112.0,
+     "saidas_media_mensal": 0.0,
+     "n_lancamentos": 3
+    },
+    "crescimento": null
+   }
+  }
+ },
+ "classify": {
+  "refund_beats_loan_and_tax": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "ESTORNO PARCELA EMPRESTIMO DAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "235a611efeb4"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "ESTORNO PARCELA EMPRESTIMO DAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "235a611efeb4",
+     "categoria": "estorno",
+     "fonte": "regra"
+    }
+   ],
+   "warnings": []
+  },
+  "loan_beats_tax_and_fee": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PARCELA EMPRESTIMO DAS TARIFA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "d86eb35dd459"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "EMPRESTIMO DAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "d3d0afa9613c"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PARCELA EMPRESTIMO DAS TARIFA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "d86eb35dd459",
+     "categoria": "emprestimo_parcela",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "EMPRESTIMO DAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "d3d0afa9613c",
+     "categoria": "emprestimo_entrada",
+     "fonte": "regra"
+    }
+   ],
+   "warnings": []
+  },
+  "owner_cpf_beats_refund": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "ESTORNO PIX 52718394609",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "914b15d0c25b"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "ESTORNO PIX 52718394609",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "521cdd0f384a"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "ESTORNO PIX 52718394609",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "914b15d0c25b",
+     "categoria": "retirada",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "ESTORNO PIX 52718394609",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "521cdd0f384a",
+     "categoria": "transferencia_propria",
+     "fonte": "regra"
+    }
+   ],
+   "warnings": []
+  },
+  "owner_cnpj_wins_over_name": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX 48192736000135 MARIA SOUZA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "515fc6166f5a"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX 48192736000135 MARIA SOUZA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "515fc6166f5a",
+     "categoria": "transferencia_propria",
+     "fonte": "regra"
+    }
+   ],
+   "warnings": []
+  },
+  "tax_and_fee_only_on_outflows": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "DAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "13f6e46bbd9e"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "TARIFA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "1fa67e60abd5"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-3.00",
+     "description": "IOF",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "5ac15852606f"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-3.00",
+     "description": "DARF",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "c65875c5ec46"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "DAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "13f6e46bbd9e",
+     "categoria": "venda",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "TARIFA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "1fa67e60abd5",
+     "categoria": "venda",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-3.00",
+     "description": "IOF",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "5ac15852606f",
+     "categoria": "tarifa",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-3.00",
+     "description": "DARF",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "c65875c5ec46",
+     "categoria": "imposto",
+     "fonte": "regra"
+    }
+   ],
+   "warnings": [
+    "Modelo local indisponível: lançamentos classificados por regras e palavras-chave."
+   ]
+  },
+  "zero_amount": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "0.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "8b989613279f"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "0.00",
+     "description": "TARIFA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "01b5ec6237ca"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "0.00",
+     "description": "NETFLIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "972f50cbe4e4"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "0.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "8b989613279f",
+     "categoria": "venda",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "0.00",
+     "description": "TARIFA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "01b5ec6237ca",
+     "categoria": "venda",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "0.00",
+     "description": "NETFLIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "972f50cbe4e4",
+     "categoria": "venda",
+     "fonte": "palavra-chave"
+    }
+   ],
+   "warnings": [
+    "Modelo local indisponível: lançamentos classificados por regras e palavras-chave."
+   ]
+  },
+  "sale_only_on_inflows": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "aac9d07cedf3"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "VENDA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "5ea7f5e8662f"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "DEPOSITO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "2c7e86c24a1d"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX RECEBIDO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "aac9d07cedf3",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "VENDA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "5ea7f5e8662f",
+     "categoria": "venda",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "DEPOSITO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "2c7e86c24a1d",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    }
+   ],
+   "warnings": [
+    "Modelo local indisponível: lançamentos classificados por regras e palavras-chave."
+   ]
+  },
+  "word_boundaries": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "TARIFAS DIVERSAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "1f63608d3bee"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "TAR",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "9e30a84dccc6"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "DASH",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "5852f3fce250"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "OIE",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "30aa4c45273c"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "OI",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "d900f15ca2fa"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "BET",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "884272a29d82"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "BETERRABA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "1e063d0486b8"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "TARIFAS DIVERSAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "1f63608d3bee",
+     "categoria": "tarifa",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "TAR",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "9e30a84dccc6",
+     "categoria": "tarifa",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "DASH",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "5852f3fce250",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "OIE",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "30aa4c45273c",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "OI",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "d900f15ca2fa",
+     "categoria": "despesa_pessoal",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "BET",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "884272a29d82",
+     "categoria": "despesa_pessoal",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "BETERRABA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "1e063d0486b8",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    }
+   ],
+   "warnings": [
+    "Modelo local indisponível: lançamentos classificados por regras e palavras-chave."
+   ]
+  },
+  "accents_digits_and_blanks": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "Salão  Beleza",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "91f2fff4b0df"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "EMPRÉSTIMO 5",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "d0bdd255d1ad"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "9abe8e177d3f"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "1.00",
+     "description": "   ",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "0d49c1e1cd93"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "café 12 3",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "a928f0379c78"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "0.00",
+     "description": "ESTORNO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "bd9917fd90a3"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "Salão  Beleza",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "91f2fff4b0df",
+     "categoria": "despesa_pessoal",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "EMPRÉSTIMO 5",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "d0bdd255d1ad",
+     "categoria": "emprestimo_parcela",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "9abe8e177d3f",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "1.00",
+     "description": "   ",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "0d49c1e1cd93",
+     "categoria": "venda",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-1.00",
+     "description": "café 12 3",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "a928f0379c78",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "0.00",
+     "description": "ESTORNO",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "bd9917fd90a3",
+     "categoria": "estorno",
+     "fonte": "regra"
+    }
+   ],
+   "warnings": [
+    "Modelo local indisponível: lançamentos classificados por regras e palavras-chave."
+   ]
+  },
+  "same_description_both_signs": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "5.00",
+     "description": "PADARIA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "28ec4f22c6d0"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-5.00",
+     "description": "PADARIA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "cd168912fbad"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-5.00",
+     "description": "PADARIA 1",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "b5b5f2d67597"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "5.00",
+     "description": "PADARIA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "28ec4f22c6d0",
+     "categoria": "venda",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-5.00",
+     "description": "PADARIA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "cd168912fbad",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-5.00",
+     "description": "PADARIA 1",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "b5b5f2d67597",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    }
+   ],
+   "warnings": [
+    "Modelo local indisponível: lançamentos classificados por regras e palavras-chave."
+   ]
+  },
+  "owner_document_on_the_line": {
+   "txs": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": "527.183.946-09",
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "60c1fcb955d7"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": "52718394609",
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "2b90af1159d8"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "PIX MARIA SOUZA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": "99999999999",
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "10c1d83f2d55"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": "48192736000135",
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "c4831f6f63ef"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX MARIA SOUZA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "3a940e71503a"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX MARIA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": "SOUZA",
+     "kind": null,
+     "upload_id": null,
+     "id": "5e4f6ebfceba"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX GRACAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "5fb39a4d00a1"
+    }
+   ],
+   "classified": [
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": "527.183.946-09",
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "60c1fcb955d7",
+     "categoria": "retirada",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": "52718394609",
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "2b90af1159d8",
+     "categoria": "transferencia_propria",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "PIX MARIA SOUZA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": "99999999999",
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "10c1d83f2d55",
+     "categoria": "venda",
+     "fonte": "palavra-chave"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "10.00",
+     "description": "PIX",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": "48192736000135",
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "c4831f6f63ef",
+     "categoria": "transferencia_propria",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX MARIA SOUZA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "3a940e71503a",
+     "categoria": "retirada",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX MARIA",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": "SOUZA",
+     "kind": null,
+     "upload_id": null,
+     "id": "5e4f6ebfceba",
+     "categoria": "retirada",
+     "fonte": "regra"
+    },
+    {
+     "date": "2026-10-01",
+     "amount": "-10.00",
+     "description": "PIX GRACAS",
+     "fitid": null,
+     "balance": null,
+     "counterparty_doc": null,
+     "counterparty_name": null,
+     "kind": null,
+     "upload_id": null,
+     "id": "5fb39a4d00a1",
+     "categoria": "despesa_negocio",
+     "fonte": "palavra-chave"
+    }
+   ],
+   "warnings": [
+    "Modelo local indisponível: lançamentos classificados por regras e palavras-chave."
+   ]
+  }
+ }
+}

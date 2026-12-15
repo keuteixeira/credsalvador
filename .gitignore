@@ -1,0 +1,11 @@
+.DS_Store
+.envrc
+**/node_modules/
+**/*.db
+
+# Segredos locais. Nunca commitar.
+.env
+**/.env
+
+# Configuração de deploy Cloudflare: fica só local
+score-empreendedor/cloudflare/

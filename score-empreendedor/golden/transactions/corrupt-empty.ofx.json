@@ -1,0 +1,17 @@
+{
+ "fixture": "corrupt-empty.ofx",
+ "passwords": [],
+ "format": "ofx",
+ "method": "none",
+ "status": "unreadable",
+ "bank": null,
+ "account": null,
+ "period_start": null,
+ "period_end": null,
+ "n_transactions": 0,
+ "warnings": [
+  "Arquivo vazio."
+ ],
+ "transactions": [],
+ "balances": []
+}

@@ -1,0 +1,46 @@
+/* Design tokens — UI colors from the CredSalvador request prototype (Design
+   canvas). */
+
+:root {
+  color-scheme: light;
+
+  /* UI chrome — CredSalvador request prototype (Design canvas), Material 3
+     style: navy primary, rose secondary, lavender containers. */
+  --page-plane: #fffbff;
+  --surface-1: #ffffff;
+  --surface-container: #f4f1f7;
+  --surface-hover: #f1eef6;
+  --text-primary: #1c1b20;
+  --text-secondary: #47464f;
+  --text-muted: #5f5e66;
+  --border-hairline: #e4e1e8;
+  --outline: #77767f;
+  --outline-variant: #c8c5d0;
+  --gridline: #e4e1e8;
+  --error: #ba1a1a;
+  --error-container: #ffdad6;
+  --on-error-container: #410002;
+
+  /* Primary (navy): filled buttons, links, selected radios */
+  --accent: #2d2d57;
+  --accent-dark: #3c3c6e;
+  --on-accent: #ffffff;
+  --accent-container: #e2e0f9;
+  --on-accent-container: #1a1a40;
+
+  /* Secondary (rose): progress meter, tonal buttons, badges */
+  --rose: #a3416f;
+  --rose-container: #ffd9e6;
+  --rose-container-hover: #ffc9db;
+  --on-rose-container: #3e0021;
+
+  /* Charts: money in / money out. Lighter steps of the navy and rose so they
+     work as fills; checked with the dataviz validator (lightness, chroma,
+     colour-blind separation, contrast on white). */
+  --chart-in: #4f4fb8;
+  --chart-out: #d0508a;
+  --chart-grid: #e4e1e8;
+}
+
+/* Light only, like the CredSalvador canvas: the request form keeps one look
+   whatever the phone's dark-mode setting (see DESIGN_SYSTEM.md). */

@@ -1,0 +1,17 @@
+{
+ "fixture": "corrupt-zip.xlsx",
+ "passwords": [],
+ "format": "xlsx",
+ "method": "none",
+ "status": "unreadable",
+ "bank": null,
+ "account": null,
+ "period_start": null,
+ "period_end": null,
+ "n_transactions": 0,
+ "warnings": [
+  "Não foi possível ler o arquivo. Verifique se é o extrato exportado pelo banco."
+ ],
+ "transactions": [],
+ "balances": []
+}

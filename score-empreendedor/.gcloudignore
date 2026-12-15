@@ -1,0 +1,16 @@
+# What `gcloud builds submit` uploads to Cloud Build: the same files as .dockerignore lets into
+# the image, plus the Dockerfile. Local data (data/, .env, uploads) never leaves the machine.
+*
+!Dockerfile
+!.dockerignore
+!server/
+!server/package.json
+!server/package-lock.json
+!server/src/
+!server/src/**
+!frontend/
+!frontend/**
+frontend/node_modules/
+frontend/dist/
+**/.env
+**/.DS_Store

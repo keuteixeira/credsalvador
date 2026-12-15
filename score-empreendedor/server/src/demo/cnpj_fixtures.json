@@ -1,0 +1,93 @@
+{
+  "_aviso": "Dados fictícios para a demonstração (CNPJ_OFFLINE=1). Nenhuma empresa real.",
+  "48192736000135": {
+    "cnpj": "48192736000135",
+    "razao_social": "MARIA DAS GRACAS SOUZA 52718394609",
+    "nome_fantasia": "Sabor da Gracinha",
+    "descricao_situacao_cadastral": "ATIVA",
+    "descricao_motivo_situacao_cadastral": "SEM MOTIVO",
+    "data_situacao_cadastral": "2022-03-10",
+    "data_inicio_atividade": "2022-03-10",
+    "cnae_fiscal": 5620104,
+    "cnae_fiscal_descricao": "Fornecimento de alimentos preparados preponderantemente para consumo domiciliar",
+    "cnaes_secundarios": [
+      {
+        "codigo": 5611203,
+        "descricao": "Lanchonetes, casas de chá, de sucos e similares"
+      }
+    ],
+    "opcao_pelo_mei": true,
+    "opcao_pelo_simples": true,
+    "porte": "MICRO EMPRESA",
+    "natureza_juridica": "Empresário (Individual)",
+    "municipio": "SALVADOR",
+    "uf": "BA",
+    "bairro": "LIBERDADE",
+    "qsa": []
+  },
+  "51937482000141": {
+    "cnpj": "51937482000141",
+    "razao_social": "JOANA PEREIRA LIMA 63829415737",
+    "nome_fantasia": "",
+    "descricao_situacao_cadastral": "ATIVA",
+    "descricao_motivo_situacao_cadastral": "SEM MOTIVO",
+    "data_situacao_cadastral": "2024-06-01",
+    "data_inicio_atividade": "2024-06-01",
+    "cnae_fiscal": 1412602,
+    "cnae_fiscal_descricao": "Confecção, sob medida, de peças do vestuário, exceto roupas íntimas",
+    "cnaes_secundarios": [
+      {
+        "codigo": 9529199,
+        "descricao": "Reparação e manutenção de outros objetos e equipamentos pessoais e domésticos não especificados anteriormente"
+      }
+    ],
+    "opcao_pelo_mei": true,
+    "opcao_pelo_simples": true,
+    "porte": "MICRO EMPRESA",
+    "natureza_juridica": "Empresário (Individual)",
+    "municipio": "SALVADOR",
+    "uf": "BA",
+    "bairro": "CAJAZEIRAS",
+    "qsa": []
+  },
+  "53728194000102": {
+    "cnpj": "53728194000102",
+    "razao_social": "CARLA SANTOS DE JESUS 74931526837",
+    "nome_fantasia": "Acarajé da Carla",
+    "descricao_situacao_cadastral": "ATIVA",
+    "descricao_motivo_situacao_cadastral": "SEM MOTIVO",
+    "data_situacao_cadastral": "2025-08-20",
+    "data_inicio_atividade": "2025-08-20",
+    "cnae_fiscal": 5611203,
+    "cnae_fiscal_descricao": "Lanchonetes, casas de chá, de sucos e similares",
+    "cnaes_secundarios": [],
+    "opcao_pelo_mei": true,
+    "opcao_pelo_simples": true,
+    "porte": "MICRO EMPRESA",
+    "natureza_juridica": "Empresário (Individual)",
+    "municipio": "SALVADOR",
+    "uf": "BA",
+    "bairro": "ITAPUA",
+    "qsa": []
+  },
+  "47281635000178": {
+    "cnpj": "47281635000178",
+    "razao_social": "ROBERTO ALVES NUNES 86142739591",
+    "nome_fantasia": "",
+    "descricao_situacao_cadastral": "INAPTA",
+    "descricao_motivo_situacao_cadastral": "OMISSÃO DE DECLARAÇÕES",
+    "data_situacao_cadastral": "2024-05-10",
+    "data_inicio_atividade": "2019-02-14",
+    "cnae_fiscal": 4781400,
+    "cnae_fiscal_descricao": "Comércio varejista de artigos do vestuário e acessórios",
+    "cnaes_secundarios": [],
+    "opcao_pelo_mei": true,
+    "opcao_pelo_simples": true,
+    "porte": "MICRO EMPRESA",
+    "natureza_juridica": "Empresário (Individual)",
+    "municipio": "SALVADOR",
+    "uf": "BA",
+    "bairro": "PERNAMBUES",
+    "qsa": []
+  }
+}

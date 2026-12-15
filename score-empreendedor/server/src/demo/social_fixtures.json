@@ -1,0 +1,160 @@
+{
+  "_aviso": "Perfis fictícios para a demonstração (CNPJ_FIXTURES=1 / CNPJ_OFFLINE=1). Datas relativas a hoje (daysAgo).",
+  "instagram": {
+    "sabordagracinha.demo": {
+      "username": "sabordagracinha.demo",
+      "fullName": "Sabor da Gracinha · Marmitas",
+      "followersCount": 1840,
+      "followsCount": 310,
+      "postsCount": 412,
+      "private": false,
+      "isBusinessAccount": true,
+      "businessCategoryName": "Restaurante",
+      "verified": false,
+      "url": "https://www.instagram.com/sabordagracinha.demo/",
+      "latestPosts": [
+        {
+          "daysAgo": 400,
+          "likesCount": 90,
+          "commentsCount": 12,
+          "isPinned": true,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 1,
+          "likesCount": 64,
+          "commentsCount": 5,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 3,
+          "likesCount": 58,
+          "commentsCount": 4,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 5,
+          "likesCount": 71,
+          "commentsCount": 5,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 8,
+          "likesCount": 49,
+          "commentsCount": 4,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 10,
+          "likesCount": 66,
+          "commentsCount": 5,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 13,
+          "likesCount": 80,
+          "commentsCount": 6,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 15,
+          "likesCount": 52,
+          "commentsCount": 4,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 19,
+          "likesCount": 61,
+          "commentsCount": 5,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 22,
+          "likesCount": 47,
+          "commentsCount": 3,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 26,
+          "likesCount": 69,
+          "commentsCount": 5,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 29,
+          "likesCount": 55,
+          "commentsCount": 4,
+          "isPinned": false,
+          "type": "Image"
+        }
+      ]
+    },
+    "acarajedacarla.demo": {
+      "username": "acarajedacarla.demo",
+      "fullName": "Acarajé da Carla",
+      "followersCount": 320,
+      "followsCount": 280,
+      "postsCount": 38,
+      "private": false,
+      "isBusinessAccount": false,
+      "businessCategoryName": null,
+      "verified": false,
+      "url": "https://www.instagram.com/acarajedacarla.demo/",
+      "latestPosts": [
+        {
+          "daysAgo": 12,
+          "likesCount": 22,
+          "commentsCount": 1,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 33,
+          "likesCount": 18,
+          "commentsCount": 1,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 41,
+          "likesCount": 30,
+          "commentsCount": 2,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 70,
+          "likesCount": 15,
+          "commentsCount": 1,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 95,
+          "likesCount": 12,
+          "commentsCount": 1,
+          "isPinned": false,
+          "type": "Image"
+        },
+        {
+          "daysAgo": 120,
+          "likesCount": 19,
+          "commentsCount": 1,
+          "isPinned": false,
+          "type": "Image"
+        }
+      ]
+    }
+  },
+  "places": {}
+}

@@ -1,0 +1,47 @@
+{
+ "fixture": "inline-csv-preamble.csv",
+ "passwords": [],
+ "format": "csv",
+ "method": "tabular",
+ "status": "ok",
+ "bank": null,
+ "account": null,
+ "period_start": "2026-09-02",
+ "period_end": "2026-09-03",
+ "n_transactions": 2,
+ "warnings": [],
+ "transactions": [
+  {
+   "date": "2026-09-02",
+   "amount": "1234.56",
+   "description": "PIX RECEBIDO - ANA B",
+   "fitid": null,
+   "balance": "2234.56",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-03",
+   "amount": "-234.56",
+   "description": "COMPRA CARTAO - ATACADAO",
+   "fitid": null,
+   "balance": "2000.00",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  }
+ ],
+ "balances": [
+  [
+   "2026-09-01",
+   "1000.00"
+  ],
+  [
+   "2026-09-03",
+   "2000.00"
+  ]
+ ]
+}

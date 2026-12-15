@@ -1,0 +1,29 @@
+{
+ "fixture": "inline-qif-br.qif",
+ "passwords": [],
+ "format": "qif",
+ "method": "qif",
+ "status": "ok",
+ "bank": null,
+ "account": null,
+ "period_start": "2026-10-05",
+ "period_end": "2026-10-05",
+ "n_transactions": 1,
+ "warnings": [
+  "Datas do QIF ambíguas; lidas como dia/mês/ano."
+ ],
+ "transactions": [
+  {
+   "date": "2026-10-05",
+   "amount": "-10.00",
+   "description": "TARIFA",
+   "fitid": null,
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  }
+ ],
+ "balances": []
+}

@@ -1,0 +1,54 @@
+{
+ "fixture": "inline-pdf-text-lines.pdf",
+ "passwords": [],
+ "format": "pdf",
+ "method": "pdf-text",
+ "status": "ok",
+ "bank": "Inter",
+ "account": null,
+ "period_start": "2026-09-01",
+ "period_end": "2026-09-30",
+ "n_transactions": 3,
+ "warnings": [],
+ "transactions": [
+  {
+   "date": "2026-09-02",
+   "amount": "100.00",
+   "description": "PIX RECEBIDO ANA B",
+   "fitid": null,
+   "balance": "1100.00",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-03",
+   "amount": "-50.00",
+   "description": "ATACADAO",
+   "fitid": null,
+   "balance": "1050.00",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-04",
+   "amount": "-9.90",
+   "description": "TARIFA",
+   "fitid": null,
+   "balance": "1040.10",
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  }
+ ],
+ "balances": [
+  [
+   "2026-09-01",
+   "1000.00"
+  ]
+ ]
+}

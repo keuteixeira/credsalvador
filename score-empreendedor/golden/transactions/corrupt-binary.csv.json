@@ -1,0 +1,17 @@
+{
+ "fixture": "corrupt-binary.csv",
+ "passwords": [],
+ "format": "csv",
+ "method": "none",
+ "status": "unreadable",
+ "bank": null,
+ "account": null,
+ "period_start": null,
+ "period_end": null,
+ "n_transactions": 0,
+ "warnings": [
+  "O arquivo não parece ser texto nem um formato de extrato conhecido."
+ ],
+ "transactions": [],
+ "balances": []
+}

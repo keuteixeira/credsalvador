@@ -1,0 +1,30 @@
+@import "./tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: var(--page-plane);
+  color: var(--text-primary);
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Large tap targets throughout — the target users fill this out on phones,
+   often with low confidence using digital forms (see
+   project_salvador_data_landscape memory). Radio dots are exempt: the whole
+   48px option row is their tap target. */
+button:not([role="radio"]) {
+  min-height: 44px;
+}
+
+/* The transparent date input over the calendar icon (DateQuestion): its own
+   picker indicator fills the whole tap target, so any click opens the picker. */
+.date-overlay::-webkit-calendar-picker-indicator {
+  position: absolute;
+  inset: 0;
+  width: auto;
+  height: auto;
+  margin: 0;
+  cursor: pointer;
+}
