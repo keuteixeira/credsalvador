@@ -25,6 +25,75 @@ make score-empreendedor   # roda um subprojeto específico (backend + frontend)
 make test                 # roda os testes de todos os subprojetos
 ```
 
+## Perguntas frequentes
+
+### Como o LLM é configurado e como ele funciona na aplicação?
+
+O app usa um modelo local pelo [Ollama](https://ollama.com), por padrão o `gemma4:12b-mlx`. Nenhum dado
+vai para um serviço de IA externo. O cliente fica em `score-empreendedor/server/src/llm.ts` e usa o AI SDK
+(`ai` + `ollama-ai-provider-v2`), com temperatura 0 e respostas validadas por schemas `zod`.
+
+O modelo só **rotula e resume**; ele nunca calcula números nem decide o score:
+
+- classifica linhas do extrato que as regras não reconheceram (`analysis/classify.ts`);
+- mapeia colunas desconhecidas de CSV/planilhas (`statements/tabular.ts`) e páginas de PDF (`statements/pdf.ts`);
+- escreve resumos curtos e reescreve as atividades do CNPJ em palavras simples (`analysis/summary.ts`,
+  `analysis/business.ts`).
+
+Se o Ollama não estiver rodando, ou com `LLM_DISABLED=1`, tudo continua funcionando só com regras, e a
+visão do analista avisa isso.
+
+| Variável | Padrão | Para quê |
+| --- | --- | --- |
+| `OLLAMA_URL` | `http://localhost:11434` | Onde o Ollama está |
+| `LLM_MODEL` | `gemma4:12b-mlx` | Modelo usado |
+| `LLM_TIMEOUT` | `180` | Tempo máximo por chamada, em segundos |
+| `LLM_DISABLED` | (vazio) | `1` desliga o modelo (só regras) |
+| `LLM_PROVIDER` | `ollama` | Único provedor por enquanto; outro provedor é mais um `case` em `createClient` |
+
+### Para que serve o Apify?
+
+O [Apify](https://apify.com) busca dados **públicos** da presença online do negócio
+(`score-empreendedor/server/src/social.ts`):
+
+- **Instagram** (actor `apify~instagram-scraper`): seguidores, posts das últimas 4 semanas e engajamento
+  do perfil que o solicitante informou. Alimenta o fator D2.
+- **Google Maps** (actor `compass~crawler-google-places`): nota, avaliações e se o lugar está fechado,
+  quando o solicitante diz ter "loja física". Serve como evidência de D1 para o analista.
+
+Precisa de `APIFY_TOKEN` em `score-empreendedor/.env` (ignorado pelo git). Cada chamada é cobrada pelo
+Apify, então os resultados ficam em cache por uma semana. Sem o token nada é buscado e o D2 fica para o
+analista avaliar. Na demo, os perfis fictícios de `server/src/demo/social_fixtures.json` são usados primeiro.
+
+### Como rodar o app localmente?
+
+Precisa de Node 24 e, para o LLM, do Ollama.
+
+```
+ollama serve                 # em outro terminal
+ollama pull gemma4:12b-mlx   # só na primeira vez
+make demo
+```
+
+O `make demo` cria três pedidos fictícios (Maria, Joana e Carla) e sobe o backend em :8010 e o frontend em
+http://localhost:5174. A visão do analista fica em http://localhost:5174/?analista. Usuário `admin`, senha
+`dev` (ou o valor de `$APP_PASSWORD`). O navegador pede esse login também ao consultar o CNPJ no formulário.
+Detalhes em [`score-empreendedor/README.md`](score-empreendedor/README.md#a-demo-no-notebook).
+
+### Como fazer o deploy?
+
+**TODO (a ser feito pela equipe que assume o projeto).** Ainda não há deploy definido para este
+repositório. O que já existe é o [`Dockerfile`](score-empreendedor/Dockerfile), que gera uma imagem com a
+página e a API numa porta só (`make docker-run` testa a imagem localmente em :8010). Falta decidir e
+documentar aqui:
+
+- [ ] Onde hospedar (provedor e região), levando em conta a LGPD.
+- [ ] Armazenamento persistente para o SQLite e para os arquivos enviados (hoje ficam no disco do container).
+- [ ] Como guardar os segredos (`APP_PASSWORD`, `ADMIN_PASSWORD`, `APIFY_TOKEN`).
+- [ ] Qual LLM usar em produção (a imagem não tem Ollama; sem `OLLAMA_URL` a análise é só por regras).
+- [ ] O valor de `RETENTION_HOURS` e o texto do aviso de privacidade
+  (`score-empreendedor/frontend/src/components/PrivacyNotice.jsx`), que precisa refletir a hospedagem escolhida.
+
 ## Por que o problema é mais difícil do que parece
 
 Salvador não tem dados históricos de inadimplência que sirvam (o programa anterior durou

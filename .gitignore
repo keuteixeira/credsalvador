@@ -7,5 +7,3 @@
 .env
 **/.env
 
-# Configuração de deploy Cloudflare: fica só local
-score-empreendedor/cloudflare/

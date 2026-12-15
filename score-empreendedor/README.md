@@ -161,7 +161,7 @@ Configurações (ambiente): `OLLAMA_URL` (padrão `http://localhost:11434`), `LL
 `LLM_DISABLED=1` (só regras), `CNPJ_FIXTURES=1` (CNPJs fictícios primeiro, depois a consulta real),
 `CNPJ_OFFLINE=1` (só CNPJs fictícios, sem rede; testes e seed), `UPLOADS_DIR` (padrão `data/uploads/`),
 `RETENTION_HOURS` (apaga pedidos e arquivos mais antigos que isso; sem valor no notebook, então nada é
-apagado; `48` no deploy de teste, veja [Promessas de privacidade](#promessas-de-privacidade-do-teste-só-para-convidados)).
+apagado; o aviso de privacidade promete `48`, veja [Promessas de privacidade](#promessas-de-privacidade-do-teste-só-para-convidados)).
 `RUN_OLLAMA_TESTS=1` ativaria os testes marcados com `ollama` (nenhum ainda; a suíte simula o modelo).
 
 ## Imagem do container
@@ -169,12 +169,9 @@ apagado; `48` no deploy de teste, veja [Promessas de privacidade](#promessas-de-
 O [`Dockerfile`](Dockerfile) faz o build do frontend e roda `node server/src/server.ts` em `node:24-slim` (Debian, porque
 os binários nativos de better-sqlite3, nodejs-polars e LiteParse são glibc; uid 1000, `TZ=America/Bahia`, porta
 `$PORT`=8080, SQLite e uploads em `/app/data`). Ele serve a
-página em `/`, a API em `/api` e `/healthz`, tudo atrás de autenticação HTTP básica. Um deploy de teste
-roda no Google Cloud Run em São Paulo (`southamerica-east1`). As notas de deploy ficaram no repositório
-original, projectsbyif/cda_5, em `gcp-deploy/salvador.md` (e descrevem o antigo backend em Python). Ele precisa de `--no-cpu-throttling`, porque
-a análise roda em segundo plano depois da resposta, e lá o `/healthz` responde 404
-(o front end do Google reserva essa rota). A configuração anterior no Cloudflare Containers foi desativada; a
-config dela está guardada localmente, fora do repositório.
+página em `/`, a API em `/api` e `/healthz`, tudo atrás de autenticação HTTP básica. O deploy ainda é um
+TODO: veja [Como fazer o deploy?](../README.md#como-fazer-o-deploy) no README da raiz. Onde quer que rode, a
+CPU precisa continuar ativa depois da resposta, porque a análise roda em segundo plano.
 
 ```bash
 APP_PASSWORD=algo make docker-run   # testa a imagem em :8010 (usuário "salvador")
@@ -190,7 +187,7 @@ APP_PASSWORD=algo make docker-run   # testa a imagem em :8010 (usuário "salvado
   Sem ele, essas rotas respondem 403 para todo mundo, que é o padrão na demo.
 - **Sem modelo local no container.** A imagem não tem Ollama, então uma análise em deploy é
   só por regras, a menos que `OLLAMA_URL` aponte para um. O LLM roda na demo do notebook.
-- **Os envios ficam no disco do container.** O Cloud Run apaga o disco quando o container para,
+- **Os envios ficam no disco do container.** Sem um volume montado, eles se perdem quando o container para,
   e com `RETENTION_HOURS=48` eles são apagados em até 48 horas de qualquer jeito. Isso serve para o
   teste; o uso real precisa antes de armazenamento persistente e de uma revisão de LGPD.
 
@@ -209,11 +206,11 @@ mesmo PR** (e a string de versão junto):
 | --- | --- |
 | Controlador: Prefeitura de Salvador / SEMDEC, com um encarregado (DPO) nomeado; a Projects by IF opera a plataforma | Só o texto do aviso |
 | Só dados fictícios; nenhuma decisão de crédito é tomada; nada vai para a instituição de crédito | Texto do aviso e a segunda caixa de consentimento; o app não verifica se os dados são fictícios |
-| Os dados ficam em servidores do Google Cloud em São Paulo | Cloud Run, Artifact Registry e secrets em `southamerica-east1` (notas de deploy no repositório original, projectsbyif/cda_5, em `gcp-deploy/salvador.md`) |
+| Os dados ficam em servidores do Google Cloud em São Paulo | **TODO:** o deploy ainda não foi definido; ajuste o aviso para a hospedagem escolhida |
 | Nenhuma consulta externa automática: sem consulta de CNPJ na Receita Federal, sem IA lendo extratos, sem Instagram nem Google Maps | `CNPJ_OFFLINE=1` (só `server/src/demo/cnpj_fixtures.json`), `LLM_DISABLED=1`, sem `APIFY_TOKEN` |
 | Só a equipe do teste (SEMDEC e Projects by IF) vê os dados, com senha | `APP_PASSWORD` só deixa solicitantes enviarem; ler exige `admin` + `ADMIN_PASSWORD` (veja acima) |
 | Tudo é apagado no máximo 48 horas depois do envio, ou antes se o serviço parar; sem cópias | `RETENTION_HOURS=48`: [`server/src/retention.ts`](server/src/retention.ts) roda na inicialização e a cada 2 horas, apagando o que tem mais de 46 horas (pedidos, análises, correções, arquivos, arquivos de rascunhos não enviados, caches de CNPJ/Instagram; o cache de rótulos do LLM a cada execução). O disco do container é apagado quando ele para |
-| O Google guarda logs técnicos de acesso (IP, horário, sem respostas) por até 30 dias | Retenção padrão do Cloud Logging |
+| O Google guarda logs técnicos de acesso (IP, horário, sem respostas) por até 30 dias | **TODO:** depende da hospedagem escolhida |
 | Direitos dos art. 18 e art. 20 (explicação do score) pelo encarregado (DPO) | Tratado por pessoas, não pelo app |
 
 **Lacunas conhecidas, para corrigir antes de o teste receber solicitantes** (PR separado):
@@ -285,7 +282,7 @@ em Node (Fastify + `better-sqlite3`, em `server/`): `src/db/database.ts` com sch
    exclusão em 48 horas ([Promessas de privacidade](#promessas-de-privacidade-do-teste-só-para-convidados)), aguardando
    validação jurídica. Os extratos e análises de solicitantes reais são dados financeiros pessoais:
    prazo de retenção, quem pode ver e registros de consentimento precisam de uma decisão antes do uso real.
-2. **Hospedagem/deploy**: só existe um deploy de teste (Cloud Run, São Paulo); o uso real precisa de
+2. **Hospedagem/deploy**: ainda não há deploy definido (veja o TODO no README da raiz); o uso real precisa de
    armazenamento persistente, armazenamento de objetos para arquivos e uma revisão de LGPD. Uma fonte oficial de CNPJ
    (Conecta gov.br) e, mais tarde, Open Finance por um parceiro ou agregador autorizado
    (Pluggy, Belvo) substituiriam o upload de arquivos; os dois precisam de acordos.

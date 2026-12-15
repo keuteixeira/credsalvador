@@ -21,8 +21,8 @@ RUN cd server && npm ci --omit=dev --ignore-scripts --no-audit --no-fund
 COPY server/src ./server/src
 COPY --from=frontend /build/dist ./frontend/dist
 
-# The image's `node` user is uid 1000, like the Mesa image. data/ holds the SQLite file and the uploads:
-# on Cloudflare Containers the disk is wiped whenever the container stops, so submissions don't survive a restart.
+# The image's `node` user is uid 1000. data/ holds the SQLite file and the uploads; without a mounted volume
+# they live on the container's disk and are lost when it stops.
 RUN mkdir -p /app/data && chown node /app/data
 USER node
 
