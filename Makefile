@@ -14,7 +14,7 @@ score-empreendedor:
 # Demo no notebook: CNPJs fictícios (outros CNPJs vão para a consulta real), três solicitações do seed analisadas com o modelo local
 # (Ollama + LLM_MODEL, padrão gemma4:12b-mlx; só regras se ele não estiver rodando), depois o app.
 # Formulário: http://localhost:5174  ·  Visão do analista: http://localhost:5174/?analista
-# Extratos de exemplo para enviar: score-empreendedor/data/demo-arquivos/
+# Extratos de exemplo para enviar: score-empreendedor/golden/fixtures/
 LLM_MODEL ?= gemma4:12b-mlx
 demo:
 	@curl -sf http://localhost:11434/api/tags | grep -q '"$(LLM_MODEL)"' \

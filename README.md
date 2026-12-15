@@ -51,6 +51,71 @@ visão do analista avisa isso.
 | `LLM_DISABLED` | (vazio) | `1` desliga o modelo (só regras) |
 | `LLM_PROVIDER` | `ollama` | Único provedor por enquanto; outro provedor é mais um `case` em `createClient` |
 
+### Como configurar o LLM num deploy remoto?
+
+A imagem do container não tem Ollama. Num deploy há três caminhos, do mais simples ao que exige código:
+
+**1. Só regras (funciona hoje).** `LLM_DISABLED=1`, ou simplesmente nenhum Ollama alcançável. O score é o
+mesmo (o modelo nunca entra nele); perde-se a classificação das linhas que as regras não reconhecem, o
+mapeamento automático de colunas/PDFs estranhos e os resumos. É o modo mais seguro para LGPD.
+
+**2. Ollama em outro servidor (funciona hoje).** Rode o Ollama numa máquina com GPU e aponte o app para ela:
+
+```
+LLM_PROVIDER=ollama
+OLLAMA_URL=https://ollama.exemplo.interno
+LLM_MODEL=gemma4:12b-mlx
+```
+
+O app checa `OLLAMA_URL/api/tags` e cai para só regras se o modelo não estiver lá. O Ollama não tem
+autenticação: deixe-o numa rede privada (VPC, VPN) ou atrás de um proxy com autenticação, nunca aberto na
+internet. Os extratos continuam numa máquina sob seu controle.
+
+**3. OpenRouter ou outro provedor hospedado (precisa de código).** Hoje `createClient` em
+`score-empreendedor/server/src/llm.ts` só conhece `ollama`. Como o app já usa o AI SDK, um provedor novo é
+mais um `case`. Exemplo com OpenRouter, que expõe uma API compatível com a da OpenAI:
+
+```bash
+cd score-empreendedor/server && npm install @ai-sdk/openai-compatible   # escolha a versão compatível com ai@7
+```
+
+```ts
+import { createOpenAICompatible } from "@ai-sdk/openai-compatible";
+
+// dentro do switch de createClient:
+case "openrouter": {
+  if (!env.OPENROUTER_API_KEY) throw new Error("Sem OPENROUTER_API_KEY.");
+  const openrouter = createOpenAICompatible({
+    name: "openrouter",
+    baseURL: "https://openrouter.ai/api/v1",
+    apiKey: env.OPENROUTER_API_KEY,
+  });
+  return new AiSdkClient(model, openrouter(model), timeoutMs);
+}
+```
+
+```
+LLM_PROVIDER=openrouter
+LLM_MODEL=google/gemma-3-12b-it   # qualquer id de modelo do OpenRouter que aceite saída JSON estruturada
+OPENROUTER_API_KEY=...
+```
+
+O `AiSdkClient` já envia temperatura 0, schema de saída e uma tentativa só, então nada mais muda.
+`defaultClient` só checa disponibilidade para o Ollama; para outros provedores, uma falha na chamada vira
+`LLMUnavailable` e a análise segue só com regras. O mesmo vale para Vertex AI, OpenAI ou Anthropic: troque
+o pacote do provedor (`@ai-sdk/google-vertex`, `@ai-sdk/openai`, `@ai-sdk/anthropic`) e as credenciais.
+
+Antes de usar um provedor hospedado:
+
+- **Os extratos saem da sua infraestrutura.** Linhas de extrato, nomes de contrapartes e atividades do
+  CNPJ vão para o OpenRouter e para o provedor do modelo. Isso precisa de revisão de LGPD e de mudança no
+  aviso de privacidade (`frontend/src/components/PrivacyNotice.jsx`), que hoje promete "sem IA".
+- No OpenRouter, restrinja os provedores a quem não guarda nem treina com os dados (configurações de
+  privacidade da conta / roteamento por provedor) e, se possível, a provedores com servidores no Brasil.
+- O cache de rótulos usa o nome do modelo na chave, então trocar `LLM_MODEL` refaz a
+  classificação.
+- Adicione `OPENROUTER_API_KEY` ao `.env.example` e ao gerenciador de segredos do deploy.
+
 ### Para que serve o Apify?
 
 O [Apify](https://apify.com) busca dados **públicos** da presença online do negócio
@@ -67,7 +132,8 @@ analista avaliar. Na demo, os perfis fictícios de `server/src/demo/social_fixtu
 
 ### Como rodar o app localmente?
 
-Precisa de Node 24 e, para o LLM, do Ollama.
+Precisa de Node 24 e, para o LLM, do Ollama. As variáveis de ambiente estão explicadas em
+[`.env.example`](.env.example) (copie para `score-empreendedor/.env`).
 
 ```
 ollama serve                 # em outro terminal
@@ -89,8 +155,8 @@ documentar aqui:
 
 - [ ] Onde hospedar (provedor e região), levando em conta a LGPD.
 - [ ] Armazenamento persistente para o SQLite e para os arquivos enviados (hoje ficam no disco do container).
-- [ ] Como guardar os segredos (`APP_PASSWORD`, `ADMIN_PASSWORD`, `APIFY_TOKEN`).
-- [ ] Qual LLM usar em produção (a imagem não tem Ollama; sem `OLLAMA_URL` a análise é só por regras).
+- [ ] Como guardar os segredos (`APP_PASSWORD`, `ADMIN_PASSWORD`, `APIFY_TOKEN`; lista completa em [`.env.example`](.env.example)).
+- [ ] Qual LLM usar em produção (a imagem não tem Ollama; veja [Como configurar o LLM num deploy remoto?](#como-configurar-o-llm-num-deploy-remoto)).
 - [ ] O valor de `RETENTION_HOURS` e o texto do aviso de privacidade
   (`score-empreendedor/frontend/src/components/PrivacyNotice.jsx`), que precisa refletir a hospedagem escolhida.
 
