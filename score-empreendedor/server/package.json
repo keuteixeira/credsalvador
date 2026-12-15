@@ -1,0 +1,35 @@
+{
+  "name": "score-empreendedor-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "seed": "node src/demo/seed.ts"
+  },
+  "dependencies": {
+    "@llamaindex/liteparse": "2.24.0",
+    "@fastify/multipart": "10.1.10",
+    "@fastify/static": "11.0.0",
+    "ai": "7.1.5",
+    "better-sqlite3": "13.2.0",
+    "decimal.js": "10.6.0",
+    "fastify": "5.12.9",
+    "fastify-type-provider-zod": "7.0.0",
+    "nodejs-polars": "0.26.2",
+    "ollama-ai-provider-v2": "4.1.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "9.6.0",
+    "@types/node": "24.19.5",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

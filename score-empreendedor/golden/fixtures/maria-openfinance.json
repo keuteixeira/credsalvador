@@ -1,0 +1,5128 @@
+{
+ "data": [
+  {
+   "transactionId": "DEMO2026090100001",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.7100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090100002",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.8400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090100003",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.5100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090100004",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.5000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090100005",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.6000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090100006",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.6600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090100007",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.8900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090100008",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "TARIFA PACOTE SERVICOS",
+   "type": "PACOTE_TARIFA_SERVICOS",
+   "transactionAmount": {
+    "amount": "29.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090200009",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.6300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090200010",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.4900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090200011",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.5200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090200012",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.6300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090200013",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.7800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090200014",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.0400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090300015",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.4200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090300016",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.1800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090300017",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.0600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090300018",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.1600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090300019",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.0800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090300020",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.0900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090300021",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.8400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090400022",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.0300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090400023",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.6500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090400024",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.7000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090400025",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.6900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090400026",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "170.2500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090500027",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "PIX ENVIADO - MARIA DAS GRAÇAS SOUZA",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "1200.0000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-05T15:00:00.000Z",
+   "partieCnpjCpf": "52718394609",
+   "partiePersonType": "PESSOA_NATURAL"
+  },
+  {
+   "transactionId": "DEMO2026090700028",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.6900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090700029",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.9100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090700030",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.7400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090700031",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.3300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090700032",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.4100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090700033",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.7000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090700034",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.3000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090700035",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.0500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090800036",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.1200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090800037",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "33.2900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090800038",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.4900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090800039",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.4000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090800040",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.5600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090900041",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.9800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090900042",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.7600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090900043",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.6300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090900044",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.1300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026090900045",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.4700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091000046",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.5900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091000047",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.4100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091000048",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.7200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091000049",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.5600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091000050",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.7800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091000051",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - HORTIFRUTI SAO JOAQUIM",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "86.6300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091000052",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "PARCELA EMPRESTIMO",
+   "type": "OPERACAO_CREDITO",
+   "transactionAmount": {
+    "amount": "412.3700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091100053",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.3600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091100054",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.9200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091100055",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.9600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091100056",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.9300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091100057",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "194.1600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091100058",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - ATACADAO",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "308.6500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091400059",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.0100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091400060",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.8500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091400061",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.4300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091400062",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.7500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091400063",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.0800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091400064",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.1600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091400065",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.9200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091500066",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.8000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091500067",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.7800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091500068",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.0800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091500069",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.0700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091500070",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.9700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091500071",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.5600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091600072",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.0200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091600073",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.1000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091600074",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.0200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091600075",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.5600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091600076",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.8200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091600077",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "32.7700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091600078",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - HORTIFRUTI SAO JOAQUIM",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "148.2500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091700079",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.8200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091700080",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091700081",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.3200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091700082",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.8400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091700083",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.3500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091700084",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.5900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091700085",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.6300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091800086",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.9800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091800087",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.1500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091800088",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.6600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091800089",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "24.6000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091800090",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.7100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026091800091",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "236.8300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092000092",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "PAGAMENTO DAS - SIMPLES NACIONAL",
+   "type": "BOLETO",
+   "transactionAmount": {
+    "amount": "74.8600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092100093",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.6200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092100094",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.1700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092100095",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.8500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092100096",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.8100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092200097",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.4800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092200098",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.3500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092200099",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.6300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092200100",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.7700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092200101",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.7300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092200102",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.3800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092200103",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.2900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092200104",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "IFOOD *PEDIDO",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "32.7400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092300105",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.1600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092300106",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.3200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092300107",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.0700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092300108",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.0900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092400109",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.4100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092400110",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.2000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092400111",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.7600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092400112",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.3200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092400113",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.2700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092400114",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.3500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092400115",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.8800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092400116",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.0600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092500117",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.8400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092500118",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.7000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092500119",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.3300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092500120",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.3600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092500121",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.1800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092500122",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "400.7200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092800123",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.8700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092800124",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.8200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092800125",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.3900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092800126",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.6600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092800127",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.5600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092800128",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.5300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092900129",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.2300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092900130",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.0800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092900131",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.3200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092900132",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.7900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092900133",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.7400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092900134",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.2600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092900135",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092900136",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.1700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026092900137",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - ATACADAO",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "384.6100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026093000138",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.7600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026093000139",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.6000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026093000140",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.7300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026093000141",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.0900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026093000142",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "GAS LIQUIGAS",
+   "type": "BOLETO",
+   "transactionAmount": {
+    "amount": "127.7000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-09-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100100143",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.8300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100100144",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.6500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100100145",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.2200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100100146",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.4700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100100147",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.4500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100100148",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "TARIFA PACOTE SERVICOS",
+   "type": "PACOTE_TARIFA_SERVICOS",
+   "transactionAmount": {
+    "amount": "29.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-01T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100200149",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.1600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100200150",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "24.2700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100200151",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100200152",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.7800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100200153",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.7200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100200154",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.7700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100200155",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.0100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100200156",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "262.7600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100500157",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.1200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100500158",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.0700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100500159",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.0400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100500160",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.4000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100500161",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.1200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100500162",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.9400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100500163",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - HORTIFRUTI SAO JOAQUIM",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "139.0700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100500164",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "PIX ENVIADO - MARIA DAS GRAÇAS SOUZA",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "1200.0000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-05T15:00:00.000Z",
+   "partieCnpjCpf": "52718394609",
+   "partiePersonType": "PESSOA_NATURAL"
+  },
+  {
+   "transactionId": "DEMO2026100600165",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.2900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100600166",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.6400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100600167",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.3500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100600168",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.6100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100600169",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "33.3200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100600170",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.6800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100700171",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.2100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100700172",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.1100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100700173",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.7100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100700174",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.7800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100700175",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.9200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100700176",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.2100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100700177",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.0800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100700178",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.3700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100700179",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "GAS LIQUIGAS",
+   "type": "BOLETO",
+   "transactionAmount": {
+    "amount": "119.3100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-07T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100800180",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.8600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100800181",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.0800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100800182",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.9600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100800183",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.4400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100800184",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.1800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100800185",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.3300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100800186",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.2400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-08T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100900187",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100900188",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.4600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100900189",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.7500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100900190",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "24.2300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026100900191",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "159.7900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101000192",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "PARCELA EMPRESTIMO",
+   "type": "OPERACAO_CREDITO",
+   "transactionAmount": {
+    "amount": "412.3700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101200193",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "24.7700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101200194",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.9400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101200195",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.9100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101200196",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.8000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101300197",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.3200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101300198",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101300199",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.4600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101300200",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.6400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101300201",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "24.9500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101300202",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.4700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101300203",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.9200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101300204",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.9600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101400205",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.3400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101400206",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.9600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101400207",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.0000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101400208",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.2500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101400209",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.0700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101400210",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.4900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101400211",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.9100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101400212",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - ATACADAO",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "505.1200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-14T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101500213",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.8100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101500214",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.4000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101500215",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.0400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101500216",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.4100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101500217",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - ATACADAO",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "404.5200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-15T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101600218",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.1900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101600219",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.6500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101600220",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "33.0200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101600221",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.9400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101600222",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "270.6700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101900223",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.3300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-19T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101900224",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-19T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101900225",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.3900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-19T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026101900226",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.0000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-19T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102000227",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102000228",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.3100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102000229",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.7800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102000230",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.1900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102000231",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.9200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102000232",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - ATACADAO",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "267.9700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102000233",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "PAGAMENTO DAS - SIMPLES NACIONAL",
+   "type": "BOLETO",
+   "transactionAmount": {
+    "amount": "76.1600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102100234",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.9900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102100235",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102100236",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.2600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102100237",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.5400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102100238",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.7300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102100239",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.1000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102100240",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.7600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-21T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102200241",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.1800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102200242",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.3500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102200243",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.1300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102200244",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.8100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102200245",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.1500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102200246",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.6700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102200247",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.5700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-22T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102300248",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102300249",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.1900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102300250",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.8000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102300251",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.1100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102300252",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.4000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102300253",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.4500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102300254",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.2800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102300255",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.6200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102300256",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "299.0800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102600257",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "32.8500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102600258",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.4800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102600259",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.1500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102600260",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.1700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102600261",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.3500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102700262",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102700263",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.4100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102700264",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.4800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102700265",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.8200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102700266",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.3300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102700267",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.6200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102700268",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.6800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102700269",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102800270",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.9300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102800271",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.5400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102800272",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.3600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102800273",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.0700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102800274",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.3700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102800275",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.2900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-28T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102900276",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.1200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102900277",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.3300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102900278",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.8200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102900279",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.4200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102900280",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.1300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102900281",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.8500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026102900282",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.0000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-29T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026103000283",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.9100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026103000284",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.3000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026103000285",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.0200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026103000286",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.1200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026103000287",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.4000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026103000288",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "400.0100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-10-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110200289",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.6800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110200290",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.4700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110200291",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.0700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110200292",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.3800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110200293",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.3100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110200294",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.7200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110200295",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.9600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110200296",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - ATACADAO",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "417.2300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110200297",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "TARIFA PACOTE SERVICOS",
+   "type": "PACOTE_TARIFA_SERVICOS",
+   "transactionAmount": {
+    "amount": "29.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-02T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110300298",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.6900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110300299",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.0600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110300300",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.8300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110300301",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.4900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110300302",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.7400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110300303",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.8400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110300304",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.5000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-03T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110400305",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.8900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110400306",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.9600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110400307",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.9200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110400308",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.3700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110400309",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.3900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110400310",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.2300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-04T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110500311",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.0600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110500312",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.8700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110500313",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.4700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110500314",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.3800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110500315",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.3900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110500316",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.7300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-05T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110500317",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "PIX ENVIADO - MARIA DAS GRAÇAS SOUZA",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "1200.0000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-05T15:00:00.000Z",
+   "partieCnpjCpf": "52718394609",
+   "partiePersonType": "PESSOA_NATURAL"
+  },
+  {
+   "transactionId": "DEMO2026110600318",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.9300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110600319",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.5500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110600320",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.8200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110600321",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.1600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110600322",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110600323",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.9100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110600324",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.4200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110600325",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "32.3200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110600326",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "180.2300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110900327",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "33.1900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110900328",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.5800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110900329",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.6700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110900330",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.2300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110900331",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.5500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110900332",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.9300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110900333",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - HORTIFRUTI SAO JOAQUIM",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "156.4300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026110900334",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "LOJAS DE ROUPA BARRA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "82.8000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-09T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111000335",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.2400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111000336",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.4300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111000337",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.8000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111000338",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.5000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111000339",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "32.0400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111000340",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "PARCELA EMPRESTIMO",
+   "type": "OPERACAO_CREDITO",
+   "transactionAmount": {
+    "amount": "412.3700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-10T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111100341",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "18.8500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111100342",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.4100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111100343",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.4500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111100344",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.0300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111100345",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Kátia M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.1300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-11T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111200346",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.2900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111200347",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.8300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111200348",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.7400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111200349",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.7300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111200350",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.8300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111200351",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111200352",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.2900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111200353",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.4400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-12T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111300354",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.2200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111300355",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.9600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111300356",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Fábio V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111300357",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.0900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111300358",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "350.3600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-13T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111600359",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.8600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111600360",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.2100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111600361",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.0300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111600362",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.0100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111600363",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.2000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-16T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111700364",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.2900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111700365",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.7200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111700366",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.1900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111700367",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.3600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111700368",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "33.5500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111700369",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.8500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111700370",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Sueli V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.0900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111700371",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.2000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-17T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111800372",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.1500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111800373",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.8100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111800374",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.2000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111800375",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.5900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111800376",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.9200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111800377",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "28.7700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-18T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111900378",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.7800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-19T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111900379",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "24.1300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-19T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111900380",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.8800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-19T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026111900381",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "44.3100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-19T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112000382",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "34.1500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112000383",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "41.5500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112000384",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.3300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112000385",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.4300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112000386",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.5300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112000387",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "222.7900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112000388",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - ATACADAO",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "416.6100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112000389",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "PAGAMENTO DAS - SIMPLES NACIONAL",
+   "type": "BOLETO",
+   "transactionAmount": {
+    "amount": "75.0400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-20T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112300390",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Lucas V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "37.9200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112300391",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "43.0100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112300392",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "23.6400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112300393",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.2000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112300394",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "33.6500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112300395",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "COMPRA CARTAO - HORTIFRUTI SAO JOAQUIM",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "146.1800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-23T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112400396",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "26.8100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112400397",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "40.4800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112400398",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga F",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "38.6000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112400399",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Ana A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.7300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112400400",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla T",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "36.4800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112400401",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "24.6700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112400402",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Hugo B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.5900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-24T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112500403",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno D",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "32.5600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112500404",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Iara R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "19.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112500405",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa M",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.6500",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112500406",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Paulo S",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "33.6100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112500407",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Olga L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "27.8800",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112500408",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Jonas G",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.3700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112500409",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Tiago N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "25.3300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112500410",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "20.6400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-25T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112600411",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Rafael V",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.5200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112600412",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Nilo A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.5300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112600413",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Elisa C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112600414",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "21.1400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112600415",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Carla N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "22.5600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112600416",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "DEBITO",
+   "transactionName": "GAS LIQUIGAS",
+   "type": "BOLETO",
+   "transactionAmount": {
+    "amount": "134.6400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-26T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112700417",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Quitéria C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "42.2600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112700418",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "33.9300",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112700419",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Vera N",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.9000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112700420",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Marta R",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "39.7400",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026112700421",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "REPASSE MAQUININHA",
+   "type": "CARTAO",
+   "transactionAmount": {
+    "amount": "388.2200",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-27T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026113000422",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner L",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "31.0600",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026113000423",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Diego P",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "29.3700",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026113000424",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Wagner C",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "35.9900",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026113000425",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Gisele A",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "30.9100",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-30T15:00:00.000Z"
+  },
+  {
+   "transactionId": "DEMO2026113000426",
+   "completedAuthorisedPaymentType": "TRANSACAO_EFETIVADA",
+   "creditDebitType": "CREDITO",
+   "transactionName": "PIX RECEBIDO - Bruno B",
+   "type": "PIX",
+   "transactionAmount": {
+    "amount": "24.0000",
+    "currency": "BRL"
+   },
+   "transactionDateTime": "2026-11-30T15:00:00.000Z"
+  }
+ ],
+ "links": {
+  "self": "https://api.exemplo.com.br/open-banking/accounts/v2/accounts/demo/transactions"
+ },
+ "meta": {
+  "requestDateTime": "2026-12-02T12:00:00Z"
+ }
+}

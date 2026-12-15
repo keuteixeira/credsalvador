@@ -1,0 +1,159 @@
+{
+ "organizada": {
+  "full_name": "Maria das Graças Souza",
+  "phone": "(71) 98765-4321",
+  "email": "maria.demo@exemplo.com",
+  "cpf": "527.183.946-09",
+  "birth_date": "14/03/1979",
+  "gender": "mulher",
+  "race_color": "preta",
+  "marital_status": "casado",
+  "education": "medio_completo",
+  "cadunico_registered": "sim",
+  "receives_social_benefit": "nao",
+  "cnpj": "48.192.736/0001-35",
+  "cnae_match": "sim",
+  "products_services": "Marmitas e quentinhas para trabalhadores do bairro, entrega por WhatsApp.",
+  "purchase_items": [
+   {
+    "description": "Freezer horizontal 400 L",
+    "cost": "3.200,00",
+    "category": "maquina_equipamento",
+    "link": "https://exemplo.com/freezer"
+   },
+   {
+    "description": "Fogão industrial 4 bocas",
+    "cost": "1.440,00",
+    "category": "maquina_equipamento"
+   }
+  ],
+  "loan_amount": "4.640,00",
+  "investment_purpose": "aumentar_producao",
+  "expected_sales_change": "aumentar",
+  "expected_sales_increase": "800,00",
+  "investment_impact": "Com o freezer consigo cozinhar para a semana e atender mais pedidos.",
+  "has_business_bank_account": "sim",
+  "pricing_basis": "valores",
+  "price_items": [
+   {
+    "name": "Marmita P",
+    "sale": "18,00",
+    "cost": "9,50",
+    "card_fee_pct": "3",
+    "sales_share_pct": "60"
+   },
+   {
+    "name": "Marmita G",
+    "sale": "25,00",
+    "cost": "13,00",
+    "card_fee_pct": "3",
+    "sales_share_pct": "40"
+   }
+  ],
+  "sales_channels": [
+   "whatsapp",
+   "instagram"
+  ],
+  "sales_whatsapp_where": "https://wa.me/5571987654321",
+  "sales_instagram_where": "https://instagram.com/sabordagracinha.demo"
+ },
+ "mistura": {
+  "full_name": "Joana Pereira Lima",
+  "phone": "(71) 99123-4567",
+  "email": "joana.demo@exemplo.com",
+  "cpf": "638.294.157-37",
+  "birth_date": "02/09/1988",
+  "gender": "mulher",
+  "race_color": "parda",
+  "marital_status": "solteiro",
+  "education": "fundamental_completo",
+  "cadunico_registered": "sim",
+  "receives_social_benefit": "sim",
+  "social_benefits": [
+   "bolsa_familia"
+  ],
+  "cnpj": "51.937.482/0001-41",
+  "cnae_match": "em_parte",
+  "products_services": "Costura sob medida, ajustes e consertos de roupas.",
+  "purchase_items": [
+   {
+    "description": "Máquina de costura reta industrial",
+    "cost": "2.300,00",
+    "category": "maquina_equipamento"
+   },
+   {
+    "description": "Mesa de corte",
+    "cost": "650,00",
+    "category": "mobiliario"
+   }
+  ],
+  "loan_amount": "2.950,00",
+  "investment_purpose": "substituir_equipamento",
+  "expected_sales_change": "manter",
+  "has_business_bank_account": "sim",
+  "pricing_basis": "valores",
+  "price_items": [
+   {
+    "name": "Ajuste de barra",
+    "sale": "25,00",
+    "cost": "4,00"
+   },
+   {
+    "name": "Vestido sob medida",
+    "sale": "180,00",
+    "cost": "70,00",
+    "card_fee_pct": "4"
+   }
+  ],
+  "sales_channels": [
+   "loja_fisica",
+   "whatsapp"
+  ],
+  "sales_loja_fisica_where": "Rua da Feira, Cajazeiras"
+ },
+ "irregular": {
+  "full_name": "Carla Santos de Jesus",
+  "phone": "(71) 98222-3344",
+  "email": "carla.demo@exemplo.com",
+  "cpf": "749.315.268-37",
+  "birth_date": "21/11/1995",
+  "gender": "mulher",
+  "race_color": "preta",
+  "marital_status": "uniao_estavel",
+  "education": "medio_incompleto",
+  "cadunico_registered": "nao",
+  "receives_social_benefit": "nao",
+  "cnpj": "53.728.194/0001-02",
+  "cnae_match": "sim",
+  "products_services": "Acarajé e abará no tabuleiro, eventos e encomendas.",
+  "purchase_items": [
+   {
+    "description": "Tacho de cobre e fritadeira",
+    "cost": "1.800,00",
+    "category": "ferramenta_utensilio"
+   },
+   {
+    "description": "Tenda e tabuleiro novos",
+    "cost": "1.200,00",
+    "category": "mobiliario"
+   },
+   {
+    "description": "Divulgação no Instagram",
+    "cost": "400,00",
+    "category": "marketing_servico"
+   }
+  ],
+  "loan_amount": "3.400,00",
+  "investment_purpose": "atender_mais_clientes",
+  "expected_sales_change": "nao_sei",
+  "has_business_bank_account": "nao",
+  "pricing_basis": "mercado",
+  "sales_channels": [
+   "ambulante",
+   "feiras",
+   "instagram"
+  ],
+  "sales_instagram_where": "https://www.instagram.com/acarajedacarla.demo/",
+  "sales_ambulante_where": "Itapuã, perto da Sereia"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "fixture": "corrupt-unsupported.docx",
+ "passwords": [],
+ "format": "docx",
+ "method": "none",
+ "status": "unreadable",
+ "bank": null,
+ "account": null,
+ "period_start": null,
+ "period_end": null,
+ "n_transactions": 0,
+ "warnings": [
+  "Formato de arquivo não suportado. Envie PDF, OFX, CSV ou planilha."
+ ],
+ "transactions": [],
+ "balances": []
+}

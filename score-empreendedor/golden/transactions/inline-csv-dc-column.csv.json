@@ -1,0 +1,38 @@
+{
+ "fixture": "inline-csv-dc-column.csv",
+ "passwords": [],
+ "format": "csv",
+ "method": "tabular",
+ "status": "ok",
+ "bank": null,
+ "account": null,
+ "period_start": "2026-10-10",
+ "period_end": "2026-10-11",
+ "n_transactions": 2,
+ "warnings": [],
+ "transactions": [
+  {
+   "date": "2026-10-10",
+   "amount": "-12.90",
+   "description": "TARIFA",
+   "fitid": null,
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-10-11",
+   "amount": "50.00",
+   "description": "PIX",
+   "fitid": null,
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  }
+ ],
+ "balances": []
+}

@@ -1,0 +1,38 @@
+{
+ "fixture": "inline-csv-nubank-small.csv",
+ "passwords": [],
+ "format": "csv",
+ "method": "tabular",
+ "status": "ok",
+ "bank": null,
+ "account": null,
+ "period_start": "2026-10-05",
+ "period_end": "2026-10-06",
+ "n_transactions": 2,
+ "warnings": [],
+ "transactions": [
+  {
+   "date": "2026-10-05",
+   "amount": "-1234.50",
+   "description": "Pagamento de boleto",
+   "fitid": "abc-1",
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-10-06",
+   "amount": "40.00",
+   "description": "Transferência recebida",
+   "fitid": "abc-2",
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  }
+ ],
+ "balances": []
+}

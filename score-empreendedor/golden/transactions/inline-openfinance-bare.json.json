@@ -1,0 +1,40 @@
+{
+ "fixture": "inline-openfinance-bare.json",
+ "passwords": [],
+ "format": "openfinance",
+ "method": "openfinance",
+ "status": "ok",
+ "bank": null,
+ "account": null,
+ "period_start": "2026-09-15",
+ "period_end": "2026-09-20",
+ "n_transactions": 2,
+ "warnings": [
+  "1 lançamento(s) futuro(s) ignorado(s)."
+ ],
+ "transactions": [
+  {
+   "date": "2026-09-15",
+   "amount": "100.00",
+   "description": "PIX RECEBIDO ANA",
+   "fitid": "TX1",
+   "balance": null,
+   "counterparty_doc": "12345678909",
+   "counterparty_name": null,
+   "kind": "PIX",
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-20",
+   "amount": "-12.90",
+   "description": "TARIFA",
+   "fitid": "TX2",
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": "TARIFA_SERVICOS_AVULSOS",
+   "upload_id": null
+  }
+ ],
+ "balances": []
+}

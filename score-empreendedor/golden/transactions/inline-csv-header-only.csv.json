@@ -1,0 +1,17 @@
+{
+ "fixture": "inline-csv-header-only.csv",
+ "passwords": [],
+ "format": "csv",
+ "method": "tabular",
+ "status": "empty",
+ "bank": null,
+ "account": null,
+ "period_start": null,
+ "period_end": null,
+ "n_transactions": 0,
+ "warnings": [
+  "Nenhum lançamento encontrado no arquivo."
+ ],
+ "transactions": [],
+ "balances": []
+}

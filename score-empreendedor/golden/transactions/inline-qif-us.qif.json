@@ -1,0 +1,38 @@
+{
+ "fixture": "inline-qif-us.qif",
+ "passwords": [],
+ "format": "qif",
+ "method": "qif",
+ "status": "ok",
+ "bank": null,
+ "account": null,
+ "period_start": "2026-09-15",
+ "period_end": "2026-09-16",
+ "n_transactions": 2,
+ "warnings": [],
+ "transactions": [
+  {
+   "date": "2026-09-15",
+   "amount": "-75.90",
+   "description": "PAGAMENTO DAS",
+   "fitid": null,
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  },
+  {
+   "date": "2026-09-16",
+   "amount": "1234.56",
+   "description": "PIX RECEBIDO venda",
+   "fitid": null,
+   "balance": null,
+   "counterparty_doc": null,
+   "counterparty_name": null,
+   "kind": null,
+   "upload_id": null
+  }
+ ],
+ "balances": []
+}
